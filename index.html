@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>COA Checker + Converter</title>
+    <script src="https://unpkg.com/xlsx/dist/xlsx.full.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h2>🧾 Cek Mismatch COA + Konversi Excel Format</h2>
+
+    <div id="fixed-toolbar">
+      <label>Data Input dari Excel (kode <tab> nama <tab> 12 nominal):</label>
+      <textarea id="input" oninput="checkMismatch()"></textarea>
+
+      <label>Pilih Departemen:</label>
+      <input type="text" id="deptSearch" onkeyup="filterDepts()" placeholder="Cari departemen..." style="width: 100%; padding: 8px; box-sizing: border-box; margin-bottom: 5px;">
+      <select id="dept" onchange="generatePivotTable()"></select>
+
+     <div class="sbu-section">
+  <label class="sbu-label">Pilih SBU:</label>
+  <div id="sbuCheckboxes">
+    <label class="sbu-option">
+      <input type="checkbox" name="sbu" value="kpnj" onchange="loadSBUData()" />
+      <span>PT Karya Pratama NiagaJaya</span>
+    </label>
+    <label class="sbu-option">
+      <input type="checkbox" name="sbu" value="isa" onchange="loadSBUData()" />
+      <span>PT Intan Sejati Andalan</span>
+    </label>
+    <label class="sbu-option">
+      <input type="checkbox" name="sbu" value="isaref" onchange="loadSBUData()" />
+      <span>PT Intan Sejati Andalan - Refinery</span>
+    </label>
+    <label class="sbu-option">
+      <input type="checkbox" name="sbu" value="kma" onchange="loadSBUData()" />
+      <span>PT Karya Mitra Andalan</span>
+    </label>
+    <label class="sbu-option">
+      <input type="checkbox" name="sbu" value="mg" onchange="loadSBUData()" />
+      <span>PT Mahkota Group, Tbk</span>
+    </label>
+    <label class="sbu-option">
+      <input type="checkbox" name="sbu" value="mul" onchange="loadSBUData()" />
+      <span>PT Mutiara Unggul Lestari</span>
+    </label>
+    <label class="sbu-option">
+      <input type="checkbox" name="sbu" value="bimp" onchange="loadSBUData()" />
+      <span>PT Berlian Inti Mekar - Palembang</span>
+    </label>
+    <label class="sbu-option">
+      <input type="checkbox" name="sbu" value="bims" onchange="loadSBUData()" />
+      <span>PT Berlian Inti Mekar - Siak</span>
+    </label>
+    <label class="sbu-option">
+      <input type="checkbox" name="sbu" value="bimr" onchange="loadSBUData()" />
+      <span>PT Berlian Inti Mekar - Rengat</span>
+    </label>
+    <label class="sbu-option">
+      <input type="checkbox" name="sbu" value="dpa" onchange="loadSBUData()" />
+      <span>PT Dumai Paricipta Abadi</span>
+    </label>
+  </div>
+</div>
+
+      <!-- <button onclick="checkMismatch()">🔍 Cek Perbedaan COA</button>
+      <button onclick="generateFiltered()">✅ Generate Data Terfilter</button>
+      <button onclick="generatePivotTable()">📊 Generate Tabel Pivot</button> -->
+      <button onclick="copyOutput()">📋 Copy Hasil</button>
+      <button onclick="exportToExcel()">📊 Export ke Excel</button>
+    </div>
+    <div id="fixed-toolbar">
+        <button onclick="generateMonthlyReport()">📈 Generate Laporan Bulanan</button>
+      <button onclick="generateBudgetLines()">📋 Generate Budget Lines</button>
+    </div>
+
+    <h3>❌ Kode COA Tidak Dikenal (Header atau Tidak Ada di Referensi):</h3>
+    <pre id="fullMismatch"></pre>
+
+    <h3>⚠️ Nama COA Tidak Sama:</h3>
+    <div id="nameMismatch"></div>
+
+    <h3>🚫 Kode COA Duplikat:</h3>
+    <div id="duplicateCodes"></div>
+
+    <h3>⚠️ COA Duplikat:</h3>
+    <pre id="duplicateCoa"></pre>
+
+    <h3>📋 Hasil setelah disaring & dikonversi (format excel):</h3>
+    <pre style="max-height: 200px;" id="output"></pre>
+
+    <h3>📊 Output Tabel (Format Gambar):</h3>
+    <div id="table-output"></div>
+
+   <script src="sbu/kpnj.js"></script>
+   <script src="sbu/isa.js"></script>
+   <script src="sbu/isaref.js"></script>
+   <script src="sbu/kma.js"></script>
+   <script src="sbu/mg.js"></script>
+   <script src="sbu/mul.js"></script>
+   <script src="sbu/bimp.js"></script>
+   <script src="sbu/bims.js"></script>
+   <script src="sbu/bimr.js"></script>
+   <script src="sbu/dpa.js"></script>
+   <script src="sbu/data.js"></script>
+   <script src="index.js"></script>
+   <script>
+     window.onload = function() {
+       loadSBUData();
+     };
+   </script>
+  </body>
+</html>

@@ -1,0 +1,147 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f9f9f9;
+}
+h2,
+h3 {
+  color: #333;
+}
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+textarea {
+  width: 100%;
+  height: 120px;
+  padding: 10px;
+  font-family: monospace;
+  font-size: 14px;
+}
+select {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  box-sizing: border-box;
+}
+button {
+  margin: 10px 5px 10px 0;
+  padding: 8px 14px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #0056b3;
+}
+pre {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 10px;
+  white-space: pre-wrap;
+  overflow-x: auto;
+}
+.mismatch-item {
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  background: #fff;
+  border-radius: 4px;
+}
+.mismatch-item div {
+  margin-top: 4px;
+}
+.fixed-toolbar {
+  position: sticky;
+  top: 0;
+  background: #f9f9f9;
+  padding: 10px 0;
+  z-index: 999;
+  border-bottom: 1px solid #ddd;
+}
+/* New Table Styles */
+.o_account_reports_table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 12px;
+  background: #fff;
+}
+.o_account_reports_table th,
+.o_account_reports_table td {
+  border: 1px solid #ddd;
+  padding: 6px;
+  text-align: left;
+}
+.o_account_reports_table th {
+  background-color: #f2f2f2;
+  font-weight: bold;
+}
+.o_account_reports_table .number {
+  text-align: right;
+}
+pre,
+#table-output,
+#nameMismatch {
+  max-height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+}
+.button-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.button-group button {
+  flex: 1 1 auto;
+}
+
+.sbu-section {
+  margin-top: 20px;
+}
+
+.sbu-label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+#sbuCheckboxes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.sbu-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #f4f4f4;
+  border: 1px solid #ccc;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+  font-size: 0.95rem;
+}
+
+.sbu-option input[type="checkbox"] {
+  transform: scale(1.2);
+  accent-color: #007bff;
+}
+
+.sbu-option:hover {
+  background-color: #e6f0ff;
+  border-color: #007bff;
+}
+
+.sbu-option input[type="checkbox"]:checked + span {
+  font-weight: bold;
+  color: #007bff;
+}
