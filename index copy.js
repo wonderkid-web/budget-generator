@@ -1,3 +1,6 @@
+let filteredLines = [];
+let overrideWithInputName = {};
+
 const sbuData = {
   kpnj: {
     name: "PT Karya Pratama NiagaJaya",
@@ -104,14 +107,23 @@ function checkMismatch() {
 
   const tidakDikenal = [];
   const namaBerbeda = [];
+  const duplicateCoa = [];
+  const duplicateCodes = {};
+  const codePositions = {};
+
   filteredLines = [];
   overrideWithInputName = {};
 
   inputLines.forEach((line, idx) => {
     const [code, name, ...values] = line.split("\t").map((v) => v.trim());
 
+    if (!codePositions[code]) {
+        codePositions[code] = [];
+    }
+    codePositions[code].push(idx + 1);
+
     if (code.endsWith(".00") || !refMap.has(code)) {
-      tidakDikenal.push(`${code}\t${name}`);
+      tidakDikenal.push(`${code}	${name}`);
       filteredLines.push({ line, remove: false });
     } else {
       const refName = refMap.get(code);
@@ -123,7 +135,21 @@ function checkMismatch() {
     }
   });
 
+  for (const code in codePositions) {
+      if (codePositions[code].length > 1) {
+          duplicateCodes[code] = codePositions[code];
+          // Add all lines with this duplicate code to the duplicateCoa array
+          codePositions[code].forEach(lineNumber => {
+              const lineIndex = lineNumber - 1; // line number is 1-based, index is 0-based
+              const line = inputLines[lineIndex];
+              const [code, name] = line.split('\t');
+              duplicateCoa.push(`${code}\t${name}`);
+          });
+      }
+  }
+
   document.getElementById("fullMismatch").textContent = tidakDikenal.join("\n");
+  document.getElementById("duplicateCoa").textContent = duplicateCoa.join("\n");
 
   const mismatchDiv = document.getElementById("nameMismatch");
   mismatchDiv.innerHTML = "";
@@ -139,6 +165,18 @@ function checkMismatch() {
     `;
     mismatchDiv.appendChild(item);
   });
+
+  const duplicateDiv = document.getElementById("duplicateCodes");
+  duplicateDiv.innerHTML = "";
+  for (const code in duplicateCodes) {
+      const item = document.createElement("div");
+      item.className = "mismatch-item";
+      item.innerHTML = `
+          <div><b>${code}</b> (COA ini ganda pada baris-baris berikut di Excel: ${duplicateCodes[code].join(', ')})</div>
+      `;
+      duplicateDiv.appendChild(item);
+  }
+  generatePivotTable();
 }
 
 function toggleRemove(index, checked) {
@@ -170,9 +208,8 @@ function generatePivotTable() {
   const refMap = new Map();
   Accounts.forEach((acc) => refMap.set(acc.code, acc.name));
 
-  const raw = document.getElementById("input").value.trim();
   const dept = document.getElementById("dept").value.trim();
-  const lines = raw.split("\n");
+  const lines = filteredLines.filter(item => !item.remove).map(item => item.line);
   
   const selectedSBU = getSelectedSBU();
   const company = selectedSBU.name;
@@ -211,7 +248,7 @@ function generatePivotTable() {
 
       for (let j = 0; j < 12; j++) {
           const val = values[j] || "";
-          const cleaned = val.replace(/\./g, "").replace(/,00$/, "").replace(/\s/g, "");
+          const cleaned = val.replace(/\./g, "").replace(/,(?=\d{3})/g, '').replace(/,00$/, "").replace(/\s/g, "");
           let number = parseInt(cleaned || "0") || 0;
           number = -number;
 
@@ -288,9 +325,8 @@ function generateMonthlyReport() {
   const refMap = new Map();
   Accounts.forEach((acc) => refMap.set(acc.code, acc.name));
 
-  const raw = document.getElementById("input").value.trim();
   const dept = document.getElementById("dept").value.trim();
-  const lines = raw.split("\n");
+  const lines = filteredLines.filter(item => !item.remove).map(item => item.line);
   
   const selectedSBU = getSelectedSBU();
   const company = selectedSBU.name;
@@ -321,7 +357,7 @@ function generateMonthlyReport() {
 
       for (let j = 0; j < 12; j++) {
           const val = values[j] || "";
-          const cleaned = val.replace(/\./g, "").replace(/,00$/, "").replace(/\s/g, "");
+          const cleaned = val.replace(/\./g, "").replace(/,(?=\d{3})/g, '').replace(/,00$/, "").replace(/\s/g, "");
           let number = parseInt(cleaned || "0") || 0;
 
           if (number === 0) continue;
@@ -455,8 +491,8 @@ function generateBudgetLines() {
   const refMap = new Map();
   Accounts.forEach((acc) => refMap.set(acc.code, acc.name));
 
-  const raw = document.getElementById("input").value.trim();
   const dept = document.getElementById("dept").value.trim();
+  const lines = filteredLines.filter(item => !item.remove).map(item => item.line);
   
   const selectedSBU = getSelectedSBU();
   const company = selectedSBU.name;
@@ -485,7 +521,7 @@ function generateBudgetLines() {
 
       for (let j = 0; j < 12; j++) {
           const val = values[j] || "";
-          const cleaned = val.replace(/\./g, "").replace(/,00$/, "").replace(/\s/g, "");
+          const cleaned = val.replace(/\./g, "").replace(/,(?=\d{3})/g, '').replace(/,00$/, "").replace(/\s/g, "");
           let number = parseInt(cleaned || "0") || 0;
 
           if (number === 0) continue;
@@ -511,5 +547,6 @@ function generateBudgetLines() {
 document.addEventListener('DOMContentLoaded', (event) => {
     loadSBUData();
     checkMismatch();
+    generateFiltered();
     generatePivotTable();
 });

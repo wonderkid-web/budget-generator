@@ -172,7 +172,7 @@ function checkMismatch() {
       const item = document.createElement("div");
       item.className = "mismatch-item";
       item.innerHTML = `
-          <div><b>${code}</b> (Baris: ${duplicateCodes[code].join(', ')})</div>
+          <div><b>${code}</b> (COA ini ganda pada baris-baris berikut di Excel: ${duplicateCodes[code].join(', ')})</div>
       `;
       duplicateDiv.appendChild(item);
   }
@@ -248,7 +248,7 @@ function generatePivotTable() {
 
       for (let j = 0; j < 12; j++) {
           const val = values[j] || "";
-          const cleaned = val.replace(/\./g, "").replace(/,00$/, "").replace(/\s/g, "");
+          const cleaned = val.replace(/\./g, "").replace(/,(?=\d{3})/g, '').replace(/,00$/, "").replace(/\s/g, "");
           let number = parseInt(cleaned || "0") || 0;
           number = -number;
 
@@ -357,7 +357,7 @@ function generateMonthlyReport() {
 
       for (let j = 0; j < 12; j++) {
           const val = values[j] || "";
-          const cleaned = val.replace(/\./g, "").replace(/,00$/, "").replace(/\s/g, "");
+          const cleaned = val.replace(/\./g, "").replace(/,(?=\d{3})/g, '').replace(/,00$/, "").replace(/\s/g, "");
           let number = parseInt(cleaned || "0") || 0;
 
           if (number === 0) continue;
@@ -521,7 +521,7 @@ function generateBudgetLines() {
 
       for (let j = 0; j < 12; j++) {
           const val = values[j] || "";
-          const cleaned = val.replace(/\./g, "").replace(/,00$/, "").replace(/\s/g, "");
+          const cleaned = val.replace(/\./g, "").replace(/,(?=\d{3})/g, '').replace(/,00$/, "").replace(/\s/g, "");
           let number = parseInt(cleaned || "0") || 0;
 
           if (number === 0) continue;

@@ -12,11 +12,11 @@
 
     <div id="fixed-toolbar">
       <label>Data Input dari Excel (kode <tab> nama <tab> 12 nominal):</label>
-      <textarea id="input"></textarea>
+      <textarea id="input" oninput="checkMismatch()"></textarea>
 
       <label>Pilih Departemen:</label>
       <input type="text" id="deptSearch" onkeyup="filterDepts()" placeholder="Cari departemen..." style="width: 100%; padding: 8px; box-sizing: border-box; margin-bottom: 5px;">
-      <select id="dept"></select>
+      <select id="dept" onchange="generatePivotTable()"></select>
 
      <div class="sbu-section">
   <label class="sbu-label">Pilih SBU:</label>
@@ -64,27 +64,46 @@
   </div>
 </div>
 
-      <button onclick="checkMismatch()">🔍 Cek Perbedaan COA</button>
+      <!-- <button onclick="checkMismatch()">🔍 Cek Perbedaan COA</button>
       <button onclick="generateFiltered()">✅ Generate Data Terfilter</button>
-      <button onclick="generatePivotTable()">📊 Generate Tabel Pivot</button>
+      <button onclick="generatePivotTable()">📊 Generate Tabel Pivot</button> -->
       <button onclick="copyOutput()">📋 Copy Hasil</button>
       <button onclick="exportToExcel()">📊 Export ke Excel</button>
+      <div style="display: flex; gap:5px;">
+        <p>-> Generator ini Opsional (hanya jika kamu ingin mengecheck data tersebut dalam bentuk yg sama pada Table Budget di Odoo)</p>
+        <button onclick="generateMonthlyReport()">📈 Generate Laporan Bulanan</button>
+        <!-- <button onclick="generateBudgetLines()">📋 Generate Budget Lines</button> -->
+      </div>
     </div>
     <div id="fixed-toolbar">
-        <button onclick="generateMonthlyReport()">📈 Generate Laporan Bulanan</button>
-      <button onclick="generateBudgetLines()">📋 Generate Budget Lines</button>
     </div>
 
-    <h3>❌ Kode COA Tidak Dikenal (Header atau Tidak Ada di Referensi):</h3>
+    <h3>❌ List Kode COA yang Tidak Dikenal/Salah Input (Bisa jadi Header dari suatu COA):</h3>
     <pre id="fullMismatch"></pre>
 
-    <h3>⚠️ Nama COA Tidak Sama:</h3>
+    <h3>⚠️ List COA yang di input tapi datanya tidak syncron dengan Bagan Akun di Odoo :</h3>
     <div id="nameMismatch"></div>
 
-    <h3>📋 Hasil setelah disaring & dikonversi (format excel):</h3>
+    <h3>🚫 List COA yg ganda dalam 1 table Excel:</h3>
+    <div id="duplicateCodes"></div>
+
+    <h3>⚠️ List COA yang duplikat namun menampilkan Nama COA nya :</h3>
+    <pre id="duplicateCoa"></pre>
+
+    <h3>📋 Hasil setelah disaring & dikonversi (format import budget pada Odoo):</h3>
     <pre style="max-height: 200px;" id="output"></pre>
 
     <h3>📊 Output Tabel (Format Gambar):</h3>
+    <p>
+      <b>
+        <strong>
+          ⚠️ NOTE ⚠️
+        </strong>
+      </b>
+      <i>
+        Jika ada data COA yang double, maka nominal nya akan di akumulasikan.!
+      </i>
+    </p>
     <div id="table-output"></div>
 
    <script src="sbu/kpnj.js"></script>
