@@ -1,5 +1,6 @@
 let filteredLines = [];
 let overrideWithInputName = {};
+let duplicateCoaByDept = {};
 
 const sbuData = {
   kpnj: {
@@ -72,6 +73,7 @@ function loadSBUData() {
   });
 
   filterDepts(); // Terapkan filter setelah memuat data baru
+  checkMismatch(); // Perbarui COA ganda setelah SBU/departemen berubah
 }
 
 const bulan = [
@@ -107,23 +109,30 @@ function checkMismatch() {
 
   const tidakDikenal = [];
   const namaBerbeda = [];
-  const duplicateCoa = [];
-  const duplicateCodes = {};
   const codePositions = {};
-
+  
+  // Reset global state
   filteredLines = [];
   overrideWithInputName = {};
+  duplicateCoaByDept = {}; 
+
+  const dept = document.getElementById("dept").value.trim();
+  if (!duplicateCoaByDept[dept]) {
+      duplicateCoaByDept[dept] = {};
+  }
 
   inputLines.forEach((line, idx) => {
     const [code, name, ...values] = line.split("\t").map((v) => v.trim());
 
     if (!codePositions[code]) {
-        codePositions[code] = [];
+        codePositions[code] = { positions: [], lines: [] };
     }
-    codePositions[code].push(idx + 1);
+    codePositions[code].positions.push(idx + 1);
+    codePositions[code].lines.push({ line, name });
+
 
     if (code.endsWith(".00") || !refMap.has(code)) {
-      tidakDikenal.push(`${code}	${name}`);
+      tidakDikenal.push(`${code}\t${name}`);
       filteredLines.push({ line, remove: false });
     } else {
       const refName = refMap.get(code);
@@ -136,20 +145,17 @@ function checkMismatch() {
   });
 
   for (const code in codePositions) {
-      if (codePositions[code].length > 1) {
-          duplicateCodes[code] = codePositions[code];
-          // Add all lines with this duplicate code to the duplicateCoa array
-          codePositions[code].forEach(lineNumber => {
-              const lineIndex = lineNumber - 1; // line number is 1-based, index is 0-based
-              const line = inputLines[lineIndex];
-              const [code, name] = line.split('\t');
-              duplicateCoa.push(`${code}\t${name}`);
-          });
+      if (codePositions[code].positions.length > 1) {
+          if (!duplicateCoaByDept[dept][code]) {
+              duplicateCoaByDept[dept][code] = {
+                  name: codePositions[code].lines[0].name, // Ambil nama dari kemunculan pertama
+                  positions: codePositions[code].positions
+              };
+          }
       }
   }
 
   document.getElementById("fullMismatch").textContent = tidakDikenal.join("\n");
-  document.getElementById("duplicateCoa").textContent = duplicateCoa.join("\n");
 
   const mismatchDiv = document.getElementById("nameMismatch");
   mismatchDiv.innerHTML = "";
@@ -165,18 +171,84 @@ function checkMismatch() {
     `;
     mismatchDiv.appendChild(item);
   });
-
-  const duplicateDiv = document.getElementById("duplicateCodes");
-  duplicateDiv.innerHTML = "";
-  for (const code in duplicateCodes) {
-      const item = document.createElement("div");
-      item.className = "mismatch-item";
-      item.innerHTML = `
-          <div><b>${code}</b> (COA ini ganda pada baris-baris berikut di Excel: ${duplicateCodes[code].join(', ')})</div>
-      `;
-      duplicateDiv.appendChild(item);
-  }
+  
+displayDuplicateCoa();
   generatePivotTable();
+}
+
+function displayDuplicateCoa() {
+    const container = document.getElementById('duplicate-list-container');
+    const saveBtn = document.getElementById('saveDuplicatesBtn');
+    container.innerHTML = '';
+    let hasDuplicates = false;
+
+    for (const dept in duplicateCoaByDept) {
+        const codes = Object.keys(duplicateCoaByDept[dept]);
+        if (codes.length > 0) {
+            hasDuplicates = true;
+            const deptHeader = document.createElement('h4');
+            deptHeader.textContent = `Departemen: ${dept}`;
+            container.appendChild(deptHeader);
+
+            const list = document.createElement('ul');
+            codes.forEach(code => {
+                const item = document.createElement('li');
+                const info = duplicateCoaByDept[dept][code];
+                item.innerHTML = `<b>${code} - ${info.name}</b> (ganda di baris: ${info.positions.join(', ')})`;
+                list.appendChild(item);
+            });
+            container.appendChild(list);
+        }
+    }
+
+    if (hasDuplicates) {
+        saveBtn.style.display = 'block';
+    } else {
+        saveBtn.style.display = 'none';
+    }
+}
+
+async function saveDuplicatesToServer() {
+    const dataToSave = [];
+    for (const department in duplicateCoaByDept) {
+        const duplicates = Object.entries(duplicateCoaByDept[department]).map(([code, info]) => ({
+            coa: code,
+            name: info.name,
+            positions: info.positions
+        }));
+
+        if (duplicates.length > 0) {
+            dataToSave.push({
+                department,
+                duplicates
+            });
+        }
+    }
+
+    if (dataToSave.length === 0) {
+        alert('Tidak ada data duplikat untuk disimpan.');
+        return;
+    }
+
+    try {
+        for (const entry of dataToSave) {
+            const response = await fetch('http://localhost:3000/duplicates', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(entry),
+            });
+
+            if (!response.ok) {
+                throw new Error(`Gagal menyimpan data untuk departemen ${entry.department}. Status: ${response.status}`);
+            }
+        }
+        alert('✅ Data COA ganda berhasil disimpan ke server!');
+    } catch (error) {
+        console.error('Error saving duplicates:', error);
+        alert(`❌ Terjadi kesalahan saat menyimpan data: ${error.message}`);
+    }
 }
 
 function toggleRemove(index, checked) {
@@ -253,7 +325,8 @@ function generatePivotTable() {
           number = -number;
 
           const [tglAwal, tglAkhir] = bulan[j];
-          const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
+          // const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
+          const analyticAccount = `${dept}`;
 
           if (isFirstResultLine) {
               result += `${budgetName}\t${startDate}\t${endDate}\t${company}\t${akun}\t${analyticAccount}\t${tglAwal}\t${tglAkhir}\t${number}\r\n`;
@@ -365,7 +438,9 @@ function generateMonthlyReport() {
           number = -number;
 
           const [tglAwal, tglAkhir] = bulan[j];
-          const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
+          // const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
+          const analyticAccount = `${dept}`;
+
 
           if (isFirstLine) {
               result += `${budgetName}\t${startDate}\t${endDate}\t${company}\t${akun}\t${analyticAccount}\t${tglAwal}\t${tglAkhir}\t${number}\n`;
@@ -528,7 +603,9 @@ function generateBudgetLines() {
 
           number = -number;
 
-          const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
+          // const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
+          const analyticAccount = `${dept}`;
+
 
           if (isFirstLine) {
               result += `${budgetName}\t${startDate}\t${endDate}\t${company}\t${akun}\t${analyticAccount}\t${bulan[j][0]}\t${bulan[j][1]}\t${number}\n`;
@@ -543,10 +620,49 @@ function generateBudgetLines() {
   document.getElementById("table-output").innerHTML = "";
 }
 
+async function markCurrentTaskAsCompleted() {
+    const selectedSBU = getSelectedSBU();
+    const companyName = selectedSBU.name;
+    const departmentName = document.getElementById("dept").value.trim();
+
+    if (!companyName || !departmentName) {
+        alert("Pilih SBU dan Departemen terlebih dahulu.");
+        return;
+    }
+
+    const dataToPost = {
+        sbu: companyName,
+        department: departmentName,
+        timestamp: new Date().toISOString()
+    };
+
+    try {
+        const response = await fetch('http://localhost:3000/completed_tasks', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify(dataToPost),
+        });
+
+        if (response.ok) {
+            alert(`✅ Tugas untuk SBU: ${companyName}, Departemen: ${departmentName} berhasil ditandai sebagai selesai!`);
+        } else {
+            throw new Error(`Gagal menandai tugas selesai. Status: ${response.status}`);
+        }
+    } catch (error) {
+        console.error('Error marking task as completed:', error);
+        alert(`❌ Terjadi kesalahan saat menandai tugas selesai: ${error.message}`);
+    }
+}
+
 // Initial population
 document.addEventListener('DOMContentLoaded', (event) => {
     loadSBUData();
     checkMismatch();
     generateFiltered();
     generatePivotTable();
+    document.getElementById('saveDuplicatesBtn').addEventListener('click', saveDuplicatesToServer);
 });
+
+

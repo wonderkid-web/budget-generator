@@ -16,6 +16,15 @@
     </div>
   </header>
 
+  <nav class="main-nav">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="duplicates.html">COA Ganda</a></li>
+      <li><a href="completed.html">Tugas Selesai</a></li>
+      <li><a href="blank_nominals.html">COA Nominal Kosong</a></li>
+    </ul>
+  </nav>
+
   <div class="container">
     <div class="column card">
       <div id="fixed-toolbar">
@@ -24,7 +33,7 @@
 
         <label>Pilih Departemen:</label>
         <input type="text" id="deptSearch" onkeyup="filterDepts()" placeholder="Cari departemen..." class="input-search">
-        <select id="dept" onchange="generatePivotTable()"></select>
+        <select id="dept" onchange="checkMismatch(); generatePivotTable()"></select>
 
         <div class="sbu-section">
           <label class="sbu-label">Pilih SBU:</label>
@@ -73,10 +82,11 @@
         </div>
 
         <div class="button-group">
-          <button onclick="copyOutput()">📋 Copy Hasil</button>
-          <button onclick="exportToExcel()">📊 Export Format Budget Odoo</button>
           <button onclick="generatePivotTable()">📈 View Excel</button>
           <button onclick="generateMonthlyReport()">📈 View Odoo</button>
+          <button onclick="window.open('duplicates.html', '_blank')">Lihat COA Ganda Tersimpan</button>
+          <button onclick="window.open('completed.html', '_blank')">Lihat Tugas Selesai</button>
+          <button onclick="window.open('blank_nominals.html', '_blank')">COA Nominal Kosong</button>
         </div>
         <p class="note">Generator ini opsional (hanya jika ingin mengecek data pada Table Budget di Odoo)</p>
       </div>
@@ -100,9 +110,11 @@
       </div>
       <div class="tab-content" id="tab3" style="display:none;">
         <h3>🚫 List COA yg ganda dalam 1 table Excel</h3>
-        <div id="duplicateCodes"></div>
-        <h3>⚠️ List COA duplikat + Nama COA</h3>
-        <pre id="duplicateCoa"></pre>
+        <div id="duplicate-list-container">
+          <!-- Data duplikat akan ditampilkan di sini oleh JavaScript -->
+        </div>
+        <button id="saveDuplicatesBtn" style="margin-top: 15px; display: none;">Simpan data COA yg ganda</button>
+        <button onclick="window.open('duplicates.html', '_blank')">Lihat COA Ganda Tersimpan</button>
       </div>
       <div class="tab-content" id="tab4" style="display:none;">
         <h3>📋 Hasil setelah disaring & dikonversi</h3>
@@ -111,9 +123,15 @@
       <div class="tab-content" id="tab5" style="display:none;">
         <h3>📊 Output Tabel (Format Gambar)</h3>
         <div id="table-output"></div>
+         <div style="display: flex; gap: 5px;">
+          <button onclick="copyOutput()">📋 Copy Hasil</button>
+          <button onclick="exportToExcel()">📊 Export Format Budget Odoo</button>
+          <button onclick="markCurrentTaskAsCompleted()">✅ Tandai sebagai Selesai</button>
+        </div>
       </div>
     </div>
   </div>
+  
    <script src="sbu/kpnj.js"></script>
    <script src="sbu/isa.js"></script>
    <script src="sbu/isaref.js"></script>

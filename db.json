@@ -1,0 +1,1693 @@
+{
+  "duplicates": [
+    {
+      "id": "a712",
+      "department": "PT. KPNJ MILL: ADMIN & UMUM: GENERAL",
+      "duplicates": [
+        {
+          "coa": "70.05.00.0000.03",
+          "name": "BIAYA SERBA-SERBI MOBIL",
+          "positions": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bb12",
+      "department": "PT. KPNJ MILL: DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.PERUMAHAN/MESS",
+      "duplicates": [
+        {
+          "coa": "70.11.00.0000.05",
+          "name": "BIAYA PEMEL.PERUMAHAN PONDOK",
+          "positions": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb0d",
+      "department": "PT. KPNJ MILL: DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.INFRASTRUKTUR",
+      "duplicates": [
+        {
+          "coa": "70.11.00.0000.06",
+          "name": "BIAYA PEMEL.TAMAN PABRIK",
+          "positions": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "971a",
+      "department": "PT. KPNJ MILL: DIVISI-FINANCE: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.01",
+          "name": "BIAYA KESEJAHTERAAN KARYAWAN",
+          "positions": [
+            4,
+            5
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA ALAT KERJA",
+          "positions": [
+            11,
+            12
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.05",
+          "name": "BIAYA KANTOR LAINNYA PABRIK",
+          "positions": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f391",
+      "department": "PT. KPNJ MILL: DIVISI-FINANCE: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.01",
+          "name": "BIAYA KESEJAHTERAAN KARYAWAN",
+          "positions": [
+            4,
+            5
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA ALAT KERJA",
+          "positions": [
+            11,
+            12
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.05",
+          "name": "BIAYA KANTOR LAINNYA PABRIK",
+          "positions": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6a78",
+      "department": "PT. KPNJ MILL: DIVISI-PROCUREMENT: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.01",
+          "name": "BIAYA KESEJAHTERAAN KARYAWAN",
+          "positions": [
+            4,
+            5
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA ALAT KERJA",
+          "positions": [
+            11,
+            12
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.05",
+          "name": "BIAYA KANTOR LAINNYA PABRIK",
+          "positions": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd55",
+      "department": "PT. KPNJ MILL: DIVISI-ACCOUNTING: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.01",
+          "name": "BIAYA KESEJAHTERAAN KARYAWAN",
+          "positions": [
+            4,
+            5
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA ALAT KERJA",
+          "positions": [
+            11,
+            12
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.05",
+          "name": "BIAYA KANTOR LAINNYA PABRIK",
+          "positions": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51eb",
+      "department": "PT. KPNJ MILL: DIVISI-MARKETING: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.01",
+          "name": "BIAYA KESEJAHTERAAN KARYAWAN",
+          "positions": [
+            4,
+            5
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA ALAT KERJA",
+          "positions": [
+            11,
+            12
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.05",
+          "name": "BIAYA KANTOR LAINNYA PABRIK",
+          "positions": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf3a",
+      "department": "PT. KPNJ MILL: DIVISI-ACCOUNTING: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.01",
+          "name": "BIAYA KESEJAHTERAAN KARYAWAN",
+          "positions": [
+            4,
+            5
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA ALAT KERJA",
+          "positions": [
+            11,
+            12
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.05",
+          "name": "BIAYA KANTOR LAINNYA PABRIK",
+          "positions": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c15",
+      "department": "PT. KPNJ MILL: DIVISI-MIS: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.01",
+          "name": "BIAYA KESEJAHTERAAN KARYAWAN",
+          "positions": [
+            4,
+            5
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA ALAT KERJA",
+          "positions": [
+            11,
+            12
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.05",
+          "name": "BIAYA KANTOR LAINNYA PABRIK",
+          "positions": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a40c",
+      "department": "PT. KPNJ MILL: DIVISI-MIS: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.01",
+          "name": "BIAYA KESEJAHTERAAN KARYAWAN",
+          "positions": [
+            4,
+            5
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA ALAT KERJA",
+          "positions": [
+            11,
+            12
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.05",
+          "name": "BIAYA KANTOR LAINNYA PABRIK",
+          "positions": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4982",
+      "department": "PT. KPNJ MILL: DIVISI-MSA: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.01",
+          "name": "BIAYA KESEJAHTERAAN KARYAWAN",
+          "positions": [
+            4,
+            5
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA ALAT KERJA",
+          "positions": [
+            11,
+            12
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.05",
+          "name": "BIAYA KANTOR LAINNYA PABRIK",
+          "positions": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "53dc",
+      "department": "PT. KPNJ MILL: DIVISI-SSL: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.01",
+          "name": "BIAYA KESEJAHTERAAN KARYAWAN",
+          "positions": [
+            4,
+            5
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA ALAT KERJA",
+          "positions": [
+            11,
+            12
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.05",
+          "name": "BIAYA KANTOR LAINNYA PABRIK",
+          "positions": [
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d8c3",
+      "department": "PT. KPNJ MILL: DIVISI-GENERAL & HE: GENERAL",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ed17",
+      "department": "PT. KPNJ MILL: DIVISI-GENERAL & HE: GENERAL/CIVIL",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3e4",
+      "department": "PT. KPNJ MILL: DIVISI-PLANTATION: GENERAL",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7be5",
+      "department": "PT. KPNJ MILL: DIVISI-SORTING: GENERAL",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f1f1",
+      "department": "PT. KPNJ MILL: DIVISI-SORTING: SPLITTER",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a5d",
+      "department": "PT. KPNJ MILL: DIVISI-WEIGHBRIDGE: GENERAL",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5bb0",
+      "department": "PT. KPNJ MILL: DIVISI-WEIGHBRIDGE: TIMBANGAN 1",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf0f",
+      "department": "PT. KPNJ MILL: DIVISI-WEIGHBRIDGE: TIMBANGAN 2",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "598c",
+      "department": "PT. KPNJ MILL: DIVISI-WAREHOUSE: GENERAL",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "45f0",
+      "department": "PT. KPNJ MILL: DIVISI-WAREHOUSE: FUEL STORAGE TANK",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab84",
+      "department": "PT. KPNJ MILL: DIVISI-PROSES: GENERAL",
+      "duplicates": [
+        {
+          "coa": "51.03.01.0000.00",
+          "name": "BIAYA RUTIN STASIUN-BIAYA GAJI",
+          "positions": [
+            1,
+            2
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "92ba",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: GENERAL",
+      "duplicates": [
+        {
+          "coa": "51.03.01.0000.00",
+          "name": "BIAYA RUTIN STASIUN-BIAYA GAJI",
+          "positions": [
+            1,
+            2
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a251",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: HYDRAULIC POWERPACK LOADING HOPPER",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f89",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: HYDRAULIC POWERPACK CAPSTAN NO. 1",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a511",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: BOLLARD NO. 1",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a209",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: BOLLARD NO. 2",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a977",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: TRANSFER CARRIAGE NO. 1",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a840",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: RAIL TRACK",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a279",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: PANEL MCC 1",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a775",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 1",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a626",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 2",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a856",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 3",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a648",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 4",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a755",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 5",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a029",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 6",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a133",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 7",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a793",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 8",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a102",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 9",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a299",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 10",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a245",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 11",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a100",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 12",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a336",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 13",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a035",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 14",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a557",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 15",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a152",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 16",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a521",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 17",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a933",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 18",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a200",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 19",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a771",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 20",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a667",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 21",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a400",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 22",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a352",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 23",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a689",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 24",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a827",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 25",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a350",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 26",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a528",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 27",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a742",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 28",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a128",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 29",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a687",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 30",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a215",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 31",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a585",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 32",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3c1d",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 32",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ff36",
+      "department": "PT. KPNJ MILL: DIVISI-STERILIZER: GENERAL",
+      "duplicates": [
+        {
+          "coa": "51.03.01.0000.00",
+          "name": "BIAYA RUTIN STASIUN-BIAYA GAJI",
+          "positions": [
+            1,
+            2
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f1d4",
+      "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: GENERAL",
+      "duplicates": [
+        {
+          "coa": "51.03.01.0000.00",
+          "name": "BIAYA RUTIN STASIUN-BIAYA GAJI",
+          "positions": [
+            1,
+            2
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e32",
+      "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: EMPTY BUNCH PRESS NO.1",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ab37",
+      "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: EMPTY BUNCH PRESS NO.2",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "21e1",
+      "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: VIBRATING BUNCH PRESS",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb05",
+      "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: LIQUOR OIL TANK",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5511",
+      "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: EMPTY BUNCH SHREDDER BOR",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ec2",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING SHED/DESPATCH: GENERAL",
+      "duplicates": [
+        {
+          "coa": "51.03.01.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA GAJI",
+          "positions": [
+            1,
+            2
+          ]
+        },
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA ALAT KERJA",
+          "positions": [
+            3,
+            4,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d18f",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING SHED/DESPATCH: RUMAH POMPA KOMPLIT",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14ee",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING SHED/DESPATCH: TANGKI TIMBUN NO. 1",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "388c",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING SHED/DESPATCH: INSTALASI PIPA",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "782f",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING SHED/DESPATCH: CATWALK / PLATFORM",
+      "duplicates": [
+        {
+          "coa": "52.01.00.0000.01",
+          "name": "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+          "positions": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "completed_tasks": [
+    {
+      "id": "c697",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.INFRASTRUKTUR",
+      "timestamp": "2025-07-21T02:38:55.006Z"
+    },
+    {
+      "id": "d7de",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-PEMEL.INVENTARIS KANTOR: PEMEL.PERABOT KANTOR",
+      "timestamp": "2025-07-21T02:40:45.309Z"
+    },
+    {
+      "id": "7b20",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-PEMEL.INVENTARIS KANTOR: PEMEL.GENSET KANTOR",
+      "timestamp": "2025-07-21T02:41:17.013Z"
+    },
+    {
+      "id": "d26b",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-PEMEL.INVENTARIS KANTOR: PEMEL.AC KANTOR",
+      "timestamp": "2025-07-21T02:41:38.965Z"
+    },
+    {
+      "id": "96a4",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-PEMEL.INVENTARIS KANTOR: PEMEL.KOMPUTER KANTOR",
+      "timestamp": "2025-07-21T02:42:07.461Z"
+    },
+    {
+      "id": "8df6",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-PEMEL.INVENTARIS KANTOR: PEMEL.PERLENGKAPAN & PERALATAN KANTOR",
+      "timestamp": "2025-07-21T02:42:51.549Z"
+    },
+    {
+      "id": "85fc",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-MARKETING: GENERAL",
+      "timestamp": "2025-07-21T02:47:54.965Z"
+    },
+    {
+      "id": "2d2a",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-ACCOUNTING: GENERAL",
+      "timestamp": "2025-07-21T02:54:20.253Z"
+    },
+    {
+      "id": "5c17",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-MIS: GENERAL",
+      "timestamp": "2025-07-21T03:05:23.211Z"
+    },
+    {
+      "id": "a458",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-SSL: GENERAL",
+      "timestamp": "2025-07-21T03:07:30.724Z"
+    },
+    {
+      "id": "1b10",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-WEIGHBRIDGE: TIMBANGAN 2",
+      "timestamp": "2025-07-21T03:17:37.122Z"
+    },
+    {
+      "id": "0c1e",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-WAREHOUSE: FUEL STORAGE TANK",
+      "timestamp": "2025-07-21T03:20:06.315Z"
+    },
+    {
+      "id": "ba9e",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: HYDRAULIC POWERPACK LOADING HOPPER",
+      "timestamp": "2025-07-21T03:28:20.466Z"
+    },
+    {
+      "id": "996e",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: HYDRAULIC POWERPACK CAPSTAN NO. 1",
+      "timestamp": "2025-07-21T03:28:26.449Z"
+    },
+    {
+      "id": "lmrk",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: GENERAL",
+      "timestamp": "2025-07-21T04:18:03.983Z"
+    },
+    {
+      "id": "t9l2",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: HYDRAULIC POWERPACK LOADING HOPPER",
+      "timestamp": "2025-07-21T04:18:03.983Z"
+    },
+    {
+      "id": "zmod",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: HYDRAULIC POWERPACK CAPSTAN NO. 1",
+      "timestamp": "2025-07-21T04:18:03.983Z"
+    },
+    {
+      "id": "7hho",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: BOLLARD NO. 1",
+      "timestamp": "2025-07-21T04:18:03.983Z"
+    },
+    {
+      "id": "f4i2",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: BOLLARD NO. 2",
+      "timestamp": "2025-07-21T04:18:03.983Z"
+    },
+    {
+      "id": "3qyh",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: TRANSFER CARRIAGE NO. 1",
+      "timestamp": "2025-07-21T04:18:03.983Z"
+    },
+    {
+      "id": "2o05",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: RAIL TRACK",
+      "timestamp": "2025-07-21T04:18:03.983Z"
+    },
+    {
+      "id": "lkvy",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: PANEL MCC 1",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "4bxd",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 1",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "zdjo",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 2",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "a8vq",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 3",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "wigs",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 4",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "wkev",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 5",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "11l6",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 6",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "fogq",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 7",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "cpv3",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 8",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "yipz",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 9",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "6crs",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 10",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "d3ss",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 11",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "i3ge",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 12",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "ngd4",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 13",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "rbum",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 14",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "89yd",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 15",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "p2ib",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 16",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "4310",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 17",
+      "timestamp": "2025-07-21T04:18:03.985Z"
+    },
+    {
+      "id": "sysn",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 18",
+      "timestamp": "2025-07-21T04:18:03.987Z"
+    },
+    {
+      "id": "johw",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 19",
+      "timestamp": "2025-07-21T04:18:03.987Z"
+    },
+    {
+      "id": "qa3y",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 20",
+      "timestamp": "2025-07-21T04:18:03.987Z"
+    },
+    {
+      "id": "l1d2",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 21",
+      "timestamp": "2025-07-21T04:18:03.987Z"
+    },
+    {
+      "id": "o8tg",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 22",
+      "timestamp": "2025-07-21T04:18:03.987Z"
+    },
+    {
+      "id": "u6t0",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 23",
+      "timestamp": "2025-07-21T04:18:03.987Z"
+    },
+    {
+      "id": "v80m",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 24",
+      "timestamp": "2025-07-21T04:18:03.987Z"
+    },
+    {
+      "id": "5cud",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 25",
+      "timestamp": "2025-07-21T04:18:03.990Z"
+    },
+    {
+      "id": "lb21",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 26",
+      "timestamp": "2025-07-21T04:18:03.992Z"
+    },
+    {
+      "id": "wfjr",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 27",
+      "timestamp": "2025-07-21T04:18:03.992Z"
+    },
+    {
+      "id": "au61",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 28",
+      "timestamp": "2025-07-21T04:18:03.992Z"
+    },
+    {
+      "id": "db19",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 29",
+      "timestamp": "2025-07-21T04:18:03.992Z"
+    },
+    {
+      "id": "s0g2",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 30",
+      "timestamp": "2025-07-21T04:18:03.992Z"
+    },
+    {
+      "id": "3ihz",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 31",
+      "timestamp": "2025-07-21T04:18:03.992Z"
+    },
+    {
+      "id": "9300",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 32",
+      "timestamp": "2025-07-21T04:18:03.992Z"
+    },
+    {
+      "id": "8c4f",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-HEAVY EQUIPMENT/ALAT BERAT: GENERAL",
+      "timestamp": "2025-07-21T06:04:30.995Z"
+    },
+    {
+      "id": "7cb9",
+      "sbu": "PT Karya Pratama NiagaJaya",
+      "department": "PT. KPNJ MILL: DIVISI-SEPEDA MOTOR OPERASIONAL: GENERAL",
+      "timestamp": "2025-07-21T06:49:08.359Z"
+    }
+  ]
+}

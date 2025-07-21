@@ -63,20 +63,31 @@ pre {
   border-bottom: 1px solid #ddd;
 }
 /* New Table Styles */
-.o_account_reports_table {
+.o_account_reports_table,
+.coa-table,
+.completed-tasks-table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 10px;
   font-size: 12px;
   background: #fff;
+  max-height: 400px; /* Adjust as needed */
+  overflow-y: auto;
+  display: block; /* Important for overflow to work on tables */
 }
 .o_account_reports_table th,
-.o_account_reports_table td {
+.o_account_reports_table td,
+.coa-table th,
+.coa-table td,
+.completed-tasks-table th,
+.completed-tasks-table td {
   border: 1px solid #ddd;
   padding: 6px;
   text-align: left;
 }
-.o_account_reports_table th {
+.o_account_reports_table th,
+.coa-table th,
+.completed-tasks-table th {
   background-color: #f2f2f2;
   font-weight: bold;
 }
@@ -308,6 +319,32 @@ pre, #table-output, #nameMismatch, #duplicateCodes {
   font-weight: 400;
   margin-left: 12px;
   opacity: 0.85;
+}
+
+.main-nav {
+  background-color: #333;
+  padding: 10px 0;
+}
+
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.main-nav a:hover {
+  background-color: #555;
 }
 
 .input-search {

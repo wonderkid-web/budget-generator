@@ -2164,3 +2164,66 @@ const departmentsKpnj = [
     "label": "PT. KPNJ MILL: DIVISI-TRANSPORT: BK 8143 VM"
   }
 ]
+
+const labels = [
+  "TROLLEY BRIDGE NO 1",
+  "TROLLEY BRIDGE NO 2",
+  "COMPRESSOR",
+  "CONDENSATE PIT C/W PUMP NO 1",
+  "CONDENSATE PIT C/W PUMP NO 2",
+  "PANEL STERILIZER",
+  "BOLLARD NO 3",
+  "BOLLARD NO 4",
+  "FAT PIT TANK NO 1",
+  "STERILIZER NO 1",
+  "STERILIZER NO 2",
+  "INDEXER RAIL TRACK NO 1",
+  "INDEXER RAIL TRACK NO 2",
+  "CATWALK C/W PLATFORM",
+  "LORY 10",
+  "LORY 11",
+  "LORY 12",
+  "LORY 13",
+  "LORY 14",
+  "LORY 15",
+  "LORY 16",
+  "LORY 17",
+  "LORY 18",
+  "LORY 19",
+  "LORY 20",
+  "LORY 21",
+  "LORY 22",
+  "LORY 23",
+  "LORY 24",
+  "LORY 25",
+  "LORY 26",
+  "LORY 27",
+  "LORY 28",
+  "LORY 29",
+  "LORY 30",
+  "LORY 31",
+  "LORY 32",
+  "LORY 33",
+  "LORY 34",
+  "LORY 35",
+  "LORY 36",
+  "LORY 37",
+  "SPLITTER"
+];
+
+
+function generateRandomId() {
+  return "a" + Math.floor(Math.random() * 1000).toString().padStart(3, "0");
+}
+
+const departmentsWithDuplicates = labels.map(label => ({
+  id: generateRandomId(),
+  department: label,
+  duplicates: [
+    {
+      coa: "52.01.00.0000.01",
+      name: "BIAYA RUTIN STASIUN-BIAYA PEMELIHARAAN & PEMAKAIAN MATERIAL / SPAREPART",
+      positions: [1, 3, 4]
+    }
+  ]
+}));
