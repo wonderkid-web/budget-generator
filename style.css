@@ -65,7 +65,8 @@ pre {
 /* New Table Styles */
 .o_account_reports_table,
 .coa-table,
-.completed-tasks-table {
+.completed-tasks-table,
+.duplicate-table {
   width: 100%;
   border-collapse: collapse;
   margin-top: 10px;
@@ -80,14 +81,17 @@ pre {
 .coa-table th,
 .coa-table td,
 .completed-tasks-table th,
-.completed-tasks-table td {
+.completed-tasks-table td,
+.duplicate-table th,
+.duplicate-table td {
   border: 1px solid #ddd;
   padding: 6px;
   text-align: left;
 }
 .o_account_reports_table th,
 .coa-table th,
-.completed-tasks-table th {
+.completed-tasks-table th,
+.duplicate-table th {
   background-color: #f2f2f2;
   font-weight: bold;
 }

@@ -1,3 +1,4 @@
+
 document.addEventListener('DOMContentLoaded', async () => {
     const displayDiv = document.getElementById('duplicate-data-display');
     displayDiv.innerHTML = ''; // Clear loading message
@@ -29,41 +30,47 @@ document.addEventListener('DOMContentLoaded', async () => {
             return;
         }
 
-        // Group by SBU (assuming department name contains SBU info)
-        const groupedBySBU = {};
+        // Group by SBU and then by Department
+        const groupedBySBUAndDept = {};
         filteredDuplicates.forEach(entry => {
+            const sbu = entry.sbu || "Unknown SBU";
             const departmentName = entry.department;
-            const sbuMatch = departmentName.match(/PT [^\s]+/);
-            const sbu = sbuMatch ? sbuMatch[0] : 'Lain-lain'; 
 
-            if (!groupedBySBU[sbu]) {
-                groupedBySBU[sbu] = {};
+            if (!groupedBySBUAndDept[sbu]) {
+                groupedBySBUAndDept[sbu] = {};
             }
-            if (!groupedBySBU[sbu][departmentName]) {
-                groupedBySBU[sbu][departmentName] = { id: entry.id, duplicates: [] }; // Store the entry ID here
+            if (!groupedBySBUAndDept[sbu][departmentName]) {
+                groupedBySBUAndDept[sbu][departmentName] = {
+                    entries: [], // Store original entries to get their IDs for deletion
+                    allDuplicates: [] // Consolidate all COA duplicates for this dept
+                };
             }
-            groupedBySBU[sbu][departmentName].duplicates.push(...entry.duplicates);
+            groupedBySBUAndDept[sbu][departmentName].entries.push(entry);
+            // Ensure duplicates is an array before pushing
+            if (Array.isArray(entry.duplicates)) {
+                groupedBySBUAndDept[sbu][departmentName].allDuplicates.push(...entry.duplicates);
+            }
         });
 
-        for (const sbu in groupedBySBU) {
+        for (const sbu in groupedBySBUAndDept) {
             const sbuSection = document.createElement('div');
             sbuSection.className = 'sbu-section';
             sbuSection.innerHTML = `<h3>SBU: ${sbu}</h3>`;
-            
-            for (const department in groupedBySBU[sbu]) {
-                const deptEntry = groupedBySBU[sbu][department]; // Get the department entry including its ID
+
+            for (const departmentName in groupedBySBUAndDept[sbu]) {
+                const deptData = groupedBySBUAndDept[sbu][departmentName];
                 const deptSection = document.createElement('div');
                 deptSection.className = 'department-section';
-                deptSection.innerHTML = `<h4>Departemen: ${department}</h4>`;
-                
+                deptSection.innerHTML = `<h4>Departemen: ${departmentName}</h4>`;
+
                 const table = document.createElement('table');
-                table.className = 'coa-table'; // Add a class for styling
+                table.className = 'duplicate-table';
                 table.innerHTML = `
                     <thead>
                         <tr>
                             <th>COA</th>
-                            <th>Nama COA</th>
-                            <th>Baris Excel</th>
+                            <th>COA Name</th>
+                            <th>Excel Rows</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -71,7 +78,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 `;
                 const tbody = table.querySelector('tbody');
 
-                deptEntry.duplicates.forEach(duplicate => {
+                deptData.allDuplicates.forEach(duplicate => {
                     const tr = document.createElement('tr');
                     tr.innerHTML = `
                         <td>${duplicate.coa}</td>
@@ -85,16 +92,10 @@ document.addEventListener('DOMContentLoaded', async () => {
                 const buttonContainer = document.createElement('div');
                 buttonContainer.className = 'button-group';
 
-                const completeButton = document.createElement('button');
-                completeButton.textContent = 'Tandai sebagai selesai';
-                completeButton.className = 'complete-button';
-                completeButton.onclick = () => markAsCompleted(sbu, department);
-                buttonContainer.appendChild(completeButton);
-
                 const deleteButton = document.createElement('button');
-                deleteButton.textContent = 'Hapus Entri Ini';
+                deleteButton.textContent = 'Hapus Semua Duplikat Dept Ini';
                 deleteButton.className = 'delete-button';
-                deleteButton.onclick = () => deleteDuplicateEntry(deptEntry.id); // Pass the entry ID
+                deleteButton.onclick = () => deleteAllDuplicatesForDepartment(sbu, departmentName);
                 buttonContainer.appendChild(deleteButton);
 
                 deptSection.appendChild(buttonContainer);
@@ -106,9 +107,39 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     } catch (error) {
         console.error('Error fetching duplicate data:', error);
-        displayDiv.innerHTML = '<p style="color: red;">Gagal memuat data COA ganda. Pastikan json-server berjalan.</p>';
+        displayDiv.innerHTML = '<p style="color: red;">Gagal memuat data COA ganda. Pastikan json-server berjalan dan file SBU dapat diakses.</p>';
     }
 });
+
+async function deleteAllDuplicatesForDepartment(sbu, department) {
+    if (!confirm(`Apakah Anda yakin ingin menghapus semua entri duplikat untuk departemen ${department} di SBU ${sbu} ini?`)) {
+        return;
+    }
+    try {
+        const response = await fetch('http://localhost:3000/duplicates');
+        if (!response.ok) {
+            throw new Error(`Gagal mengambil data duplikat. Status: ${response.status}`);
+        }
+        const allDuplicates = await response.json();
+
+        const entriesToDelete = allDuplicates.filter(entry => entry.sbu === sbu && entry.department === department);
+
+        for (const entry of entriesToDelete) {
+            const deleteResponse = await fetch(`http://localhost:3000/duplicates/${entry.id}`, {
+                method: 'DELETE',
+            });
+            if (!deleteResponse.ok) {
+                throw new Error(`Gagal menghapus entri ${entry.id}. Status: ${deleteResponse.status}`);
+            }
+        }
+
+        alert(`✅ Semua entri duplikat untuk departemen ${department} di SBU ${sbu} berhasil dihapus!`);
+        location.reload(); // Reload to update the list
+    } catch (error) {
+        console.error('Error deleting duplicates for department:', error);
+        alert(`❌ Terjadi kesalahan saat menghapus entri duplikat: ${error.message}`);
+    }
+}
 
 async function deleteDuplicateEntry(entryId) {
     if (!confirm('Apakah Anda yakin ingin menghapus entri duplikat ini?')) {
@@ -131,31 +162,4 @@ async function deleteDuplicateEntry(entryId) {
     }
 }
 
-async function markAsCompleted(sbu, department) {
-    const dataToPost = {
-        sbu: sbu,
-        department: department,
-        timestamp: new Date().toISOString()
-    };
 
-    try {
-        const response = await fetch('http://localhost:3000/completed_duplicates', {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json',
-            },
-            body: JSON.stringify(dataToPost),
-        });
-
-        if (response.ok) {
-            alert(`✅ Departemen ${department} dari SBU ${sbu} berhasil ditandai sebagai selesai!`);
-            // Optionally, remove the section from display or refresh the page
-            location.reload(); 
-        } else {
-            throw new Error(`Gagal menandai selesai. Status: ${response.status}`);
-        }
-    } catch (error) {
-        console.error('Error marking as completed:', error);
-        alert(`❌ Terjadi kesalahan saat menandai selesai: ${error.message}`);
-    }
-}

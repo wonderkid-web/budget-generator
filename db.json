@@ -3,6 +3,7 @@
     {
       "id": "a712",
       "department": "PT. KPNJ MILL: ADMIN & UMUM: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "70.05.00.0000.03",
@@ -17,6 +18,7 @@
     {
       "id": "bb12",
       "department": "PT. KPNJ MILL: DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.PERUMAHAN/MESS",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "70.11.00.0000.05",
@@ -31,6 +33,7 @@
     {
       "id": "eb0d",
       "department": "PT. KPNJ MILL: DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.INFRASTRUKTUR",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "70.11.00.0000.06",
@@ -45,6 +48,7 @@
     {
       "id": "971a",
       "department": "PT. KPNJ MILL: DIVISI-FINANCE: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "81.06.00.0000.01",
@@ -75,6 +79,7 @@
     {
       "id": "f391",
       "department": "PT. KPNJ MILL: DIVISI-FINANCE: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "81.06.00.0000.01",
@@ -105,6 +110,7 @@
     {
       "id": "6a78",
       "department": "PT. KPNJ MILL: DIVISI-PROCUREMENT: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "81.06.00.0000.01",
@@ -135,6 +141,7 @@
     {
       "id": "dd55",
       "department": "PT. KPNJ MILL: DIVISI-ACCOUNTING: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "81.06.00.0000.01",
@@ -165,6 +172,7 @@
     {
       "id": "51eb",
       "department": "PT. KPNJ MILL: DIVISI-MARKETING: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "81.06.00.0000.01",
@@ -195,6 +203,7 @@
     {
       "id": "cf3a",
       "department": "PT. KPNJ MILL: DIVISI-ACCOUNTING: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "81.06.00.0000.01",
@@ -225,6 +234,7 @@
     {
       "id": "1c15",
       "department": "PT. KPNJ MILL: DIVISI-MIS: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "81.06.00.0000.01",
@@ -255,6 +265,7 @@
     {
       "id": "a40c",
       "department": "PT. KPNJ MILL: DIVISI-MIS: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "81.06.00.0000.01",
@@ -285,6 +296,7 @@
     {
       "id": "4982",
       "department": "PT. KPNJ MILL: DIVISI-MSA: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "81.06.00.0000.01",
@@ -315,6 +327,7 @@
     {
       "id": "53dc",
       "department": "PT. KPNJ MILL: DIVISI-SSL: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "81.06.00.0000.01",
@@ -345,6 +358,7 @@
     {
       "id": "d8c3",
       "department": "PT. KPNJ MILL: DIVISI-GENERAL & HE: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -359,6 +373,7 @@
     {
       "id": "ed17",
       "department": "PT. KPNJ MILL: DIVISI-GENERAL & HE: GENERAL/CIVIL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -375,6 +390,7 @@
     {
       "id": "b3e4",
       "department": "PT. KPNJ MILL: DIVISI-PLANTATION: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -391,6 +407,7 @@
     {
       "id": "7be5",
       "department": "PT. KPNJ MILL: DIVISI-SORTING: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -407,6 +424,7 @@
     {
       "id": "f1f1",
       "department": "PT. KPNJ MILL: DIVISI-SORTING: SPLITTER",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -422,6 +440,7 @@
     {
       "id": "7a5d",
       "department": "PT. KPNJ MILL: DIVISI-WEIGHBRIDGE: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -438,6 +457,7 @@
     {
       "id": "5bb0",
       "department": "PT. KPNJ MILL: DIVISI-WEIGHBRIDGE: TIMBANGAN 1",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -453,6 +473,7 @@
     {
       "id": "cf0f",
       "department": "PT. KPNJ MILL: DIVISI-WEIGHBRIDGE: TIMBANGAN 2",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -468,6 +489,7 @@
     {
       "id": "598c",
       "department": "PT. KPNJ MILL: DIVISI-WAREHOUSE: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -484,6 +506,7 @@
     {
       "id": "45f0",
       "department": "PT. KPNJ MILL: DIVISI-WAREHOUSE: FUEL STORAGE TANK",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -499,6 +522,7 @@
     {
       "id": "ab84",
       "department": "PT. KPNJ MILL: DIVISI-PROSES: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "51.03.01.0000.00",
@@ -523,6 +547,7 @@
     {
       "id": "92ba",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "51.03.01.0000.00",
@@ -547,6 +572,7 @@
     {
       "id": "a251",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: HYDRAULIC POWERPACK LOADING HOPPER",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -562,6 +588,7 @@
     {
       "id": "8f89",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: HYDRAULIC POWERPACK CAPSTAN NO. 1",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -577,6 +604,7 @@
     {
       "id": "a511",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: BOLLARD NO. 1",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -592,6 +620,7 @@
     {
       "id": "a209",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: BOLLARD NO. 2",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -607,6 +636,7 @@
     {
       "id": "a977",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: TRANSFER CARRIAGE NO. 1",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -622,6 +652,7 @@
     {
       "id": "a840",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: RAIL TRACK",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -637,6 +668,7 @@
     {
       "id": "a279",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: PANEL MCC 1",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -652,6 +684,7 @@
     {
       "id": "a775",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 1",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -667,6 +700,7 @@
     {
       "id": "a626",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 2",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -682,6 +716,7 @@
     {
       "id": "a856",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 3",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -697,6 +732,7 @@
     {
       "id": "a648",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 4",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -712,6 +748,7 @@
     {
       "id": "a755",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 5",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -727,6 +764,7 @@
     {
       "id": "a029",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 6",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -742,6 +780,7 @@
     {
       "id": "a133",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 7",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -757,6 +796,7 @@
     {
       "id": "a793",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 8",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -772,6 +812,7 @@
     {
       "id": "a102",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 9",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -787,6 +828,7 @@
     {
       "id": "a299",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 10",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -802,6 +844,7 @@
     {
       "id": "a245",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 11",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -817,6 +860,7 @@
     {
       "id": "a100",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 12",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -832,6 +876,7 @@
     {
       "id": "a336",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 13",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -847,6 +892,7 @@
     {
       "id": "a035",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 14",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -862,6 +908,7 @@
     {
       "id": "a557",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 15",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -877,6 +924,7 @@
     {
       "id": "a152",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 16",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -892,6 +940,7 @@
     {
       "id": "a521",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 17",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -907,6 +956,7 @@
     {
       "id": "a933",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 18",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -922,6 +972,7 @@
     {
       "id": "a200",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 19",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -937,6 +988,7 @@
     {
       "id": "a771",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 20",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -952,6 +1004,7 @@
     {
       "id": "a667",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 21",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -967,6 +1020,7 @@
     {
       "id": "a400",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 22",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -982,6 +1036,7 @@
     {
       "id": "a352",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 23",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -997,6 +1052,7 @@
     {
       "id": "a689",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 24",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1012,6 +1068,7 @@
     {
       "id": "a827",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 25",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1027,6 +1084,7 @@
     {
       "id": "a350",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 26",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1042,6 +1100,7 @@
     {
       "id": "a528",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 27",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1057,6 +1116,7 @@
     {
       "id": "a742",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 28",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1072,6 +1132,7 @@
     {
       "id": "a128",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 29",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1087,6 +1148,7 @@
     {
       "id": "a687",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 30",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1102,6 +1164,7 @@
     {
       "id": "a215",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 31",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1117,6 +1180,7 @@
     {
       "id": "a585",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 32",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1132,6 +1196,7 @@
     {
       "id": "3c1d",
       "department": "PT. KPNJ MILL: DIVISI-LOADING RAMP: LORRY 32",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1147,6 +1212,7 @@
     {
       "id": "ff36",
       "department": "PT. KPNJ MILL: DIVISI-STERILIZER: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "51.03.01.0000.00",
@@ -1171,6 +1237,7 @@
     {
       "id": "f1d4",
       "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "51.03.01.0000.00",
@@ -1195,6 +1262,7 @@
     {
       "id": "8e32",
       "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: EMPTY BUNCH PRESS NO.1",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1210,6 +1278,7 @@
     {
       "id": "ab37",
       "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: EMPTY BUNCH PRESS NO.2",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1225,6 +1294,7 @@
     {
       "id": "21e1",
       "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: VIBRATING BUNCH PRESS",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1240,6 +1310,7 @@
     {
       "id": "fb05",
       "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: LIQUOR OIL TANK",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1255,6 +1326,7 @@
     {
       "id": "5511",
       "department": "PT. KPNJ MILL: DIVISI-BUNCH PRESS: EMPTY BUNCH SHREDDER BOR",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1270,6 +1342,7 @@
     {
       "id": "3ec2",
       "department": "PT. KPNJ MILL: DIVISI-LOADING SHED/DESPATCH: GENERAL",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "51.03.01.0000.01",
@@ -1294,6 +1367,7 @@
     {
       "id": "d18f",
       "department": "PT. KPNJ MILL: DIVISI-LOADING SHED/DESPATCH: RUMAH POMPA KOMPLIT",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1309,6 +1383,7 @@
     {
       "id": "14ee",
       "department": "PT. KPNJ MILL: DIVISI-LOADING SHED/DESPATCH: TANGKI TIMBUN NO. 1",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1324,6 +1399,7 @@
     {
       "id": "388c",
       "department": "PT. KPNJ MILL: DIVISI-LOADING SHED/DESPATCH: INSTALASI PIPA",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1339,6 +1415,7 @@
     {
       "id": "782f",
       "department": "PT. KPNJ MILL: DIVISI-LOADING SHED/DESPATCH: CATWALK / PLATFORM",
+      "sbu": "PT Karya Pratama NiagaJaya",
       "duplicates": [
         {
           "coa": "52.01.00.0000.01",
@@ -1347,6 +1424,140 @@
             1,
             3,
             4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3187",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-FINANCE: GENERAL",
+      "duplicates": [
+        {
+          "coa": "",
+          "name": "BY RUTIN - UTILITI",
+          "positions": [
+            4,
+            6,
+            14
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.07",
+          "name": "BIAYA PEMEL. INVENTORY / PERLENGKAPAN & PERALATAN KANTOR",
+          "positions": [
+            8,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26c2",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-ADMIN & UMUM: GENERAL",
+      "duplicates": [
+        {
+          "coa": "70.01.00.0000.00",
+          "name": "BIAYA GAJI & THR",
+          "positions": [
+            2,
+            6
+          ]
+        },
+        {
+          "coa": "70.01.00.0000.01",
+          "name": "BIAYA GAJI BULANAN",
+          "positions": [
+            3,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e1d",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-FINANCE: GENERAL",
+      "duplicates": [
+        {
+          "coa": "",
+          "name": "BY RUTIN - UTILITI",
+          "positions": [
+            4,
+            6,
+            14
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.07",
+          "name": "BIAYA PEMEL. INVENTORY / PERLENGKAPAN & PERALATAN KANTOR",
+          "positions": [
+            8,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b0b1",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-PROCUREMENT: GENERAL",
+      "duplicates": [
+        {
+          "coa": "70.06.00.0000.07",
+          "name": "BIAYA PEMEL. INVENTORY / PERLENGKAPAN & PERALATAN KANTOR",
+          "positions": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1e0c",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-HCM: GENERAL",
+      "duplicates": [
+        {
+          "coa": "",
+          "name": "BY RUTIN - UTILITI",
+          "positions": [
+            4,
+            6,
+            14
+          ]
+        },
+        {
+          "coa": "70.06.00.0000.07",
+          "name": "BIAYA PEMEL. INVENTORY / PERLENGKAPAN & PERALATAN KANTOR",
+          "positions": [
+            8,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3eb4",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-SECURITY: GENERAL",
+      "duplicates": [
+        {
+          "coa": "81.06.00.0000.06",
+          "name": "BIAYA SERBA-SERBI KARYAWAN",
+          "positions": [
+            4,
+            15
+          ]
+        },
+        {
+          "coa": "",
+          "name": "BY RUTIN - PERKANTORAN",
+          "positions": [
+            5,
+            9,
+            11
           ]
         }
       ]
@@ -1688,6 +1899,60 @@
       "sbu": "PT Karya Pratama NiagaJaya",
       "department": "PT. KPNJ MILL: DIVISI-SEPEDA MOTOR OPERASIONAL: GENERAL",
       "timestamp": "2025-07-21T06:49:08.359Z"
+    },
+    {
+      "id": "4c3c",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.BANGUNAN/GEDUNG",
+      "timestamp": "2025-07-22T08:01:06.376Z"
+    },
+    {
+      "id": "dabd",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.PERUMAHAN/MESS",
+      "timestamp": "2025-07-22T08:01:52.768Z"
+    },
+    {
+      "id": "3130",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.INFRASTRUKTUR",
+      "timestamp": "2025-07-22T08:02:28.224Z"
+    },
+    {
+      "id": "134f",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MSA: GENERAL",
+      "timestamp": "2025-07-22T09:46:55.246Z"
+    },
+    {
+      "id": "5ae8",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): GENERAL & HE: GENERAL/CIVIL",
+      "timestamp": "2025-07-22T09:49:03.478Z"
+    },
+    {
+      "id": "0cc5",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): PLANTATION: GENERAL",
+      "timestamp": "2025-07-22T09:52:09.237Z"
+    },
+    {
+      "id": "bac9",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-WAREHOUSE: GENERAL",
+      "timestamp": "2025-07-22T09:52:57.421Z"
+    },
+    {
+      "id": "c53e",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-WAREHOUSE: FUEL STORAGE TANK",
+      "timestamp": "2025-07-22T09:53:14.853Z"
+    },
+    {
+      "id": "e8ec",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LAB: GENERAL",
+      "timestamp": "2025-07-22T09:55:26.501Z"
     }
   ]
 }

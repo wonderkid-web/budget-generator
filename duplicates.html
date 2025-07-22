@@ -1,39 +1,57 @@
 <!DOCTYPE html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Daftar COA Ganda</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      .sbu-section {
+        max-height: 400px;
+        overflow-y: auto;
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin-bottom: 20px;
+      }
+    </style>
+  </head>
+  <body>
     <header class="main-header">
-        <div class="header-content">
-            <span class="logo">🧾</span>
-            <h1>Daftar COA Ganda</h1>
-            <span class="subtitle">Data Duplikat dari Excel</span>
-        </div>
+      <div class="header-content">
+        <span class="logo">🧾</span>
+        <h1>Daftar COA Ganda</h1>
+        <span class="subtitle">Data Duplikat dari Excel</span>
+      </div>
     </header>
 
     <nav class="main-nav">
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="duplicates.html">COA Ganda</a></li>
-            <li><a href="completed.html">Tugas Selesai</a></li>
-            <li><a href="blank_nominals.html">COA Nominal Kosong</a></li>
-        </ul>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="duplicates.html">Dept. Bermasalah</a></li>
+        <li><a href="completed.html">Tugas Selesai</a></li>
+        <li><a href="blank_nominals.html">COA Nominal Kosong</a></li>
+      </ul>
     </nav>
 
     <div class="container">
-        <div class="column card">
-            <h2>COA Ganda Tersimpan</h2>
-            <div id="duplicate-data-display">
-                <!-- Data duplikat akan dimuat di sini oleh JavaScript -->
-                <p>Memuat data...</p>
-            </div>
+      <div class="column card">
+        <h2>COA Ganda Tersimpan</h2>
+        <div id="duplicate-data-display">
+          <!-- Data duplikat akan dimuat di sini oleh JavaScript -->
         </div>
+      </div>
     </div>
 
+    <script src="sbu/bimp.js"></script>
+    <script src="sbu/bimr.js"></script>
+    <script src="sbu/bims.js"></script>
+    <script src="sbu/dpa.js"></script>
+    <script src="sbu/isa.js"></script>
+    <script src="sbu/isaref.js"></script>
+    <script src="sbu/kma.js"></script>
+    <script src="sbu/kpnj.js"></script>
+    <script src="sbu/mul.js"></script>
+    <script src="sbu/mg.js"></script>
     <script src="duplicates.js"></script>
-</body>
+  </body>
 </html>

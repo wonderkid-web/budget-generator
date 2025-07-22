@@ -3,69 +3,74 @@ let overrideWithInputName = {};
 let duplicateCoaByDept = {};
 
 const sbuData = {
-  kpnj: {
-    name: "PT Karya Pratama NiagaJaya",
-    departments: typeof departmentsKpnj !== 'undefined' ? departmentsKpnj : []
-  },
-  isa: {
-    name: "PT Intan Sejati Andalan",
-    departments: typeof departmentsIsa !== 'undefined' ? departmentsIsa : []
-  },
-  isaref: {
-    name: "PT Intan Sejati Andalan - Refinery",
-    departments: typeof departmentsIsaref !== 'undefined' ? departmentsIsaref : []
-  },
-  kma: {
-    name: "PT Karya Mitra Andalan",
-    departments: typeof departmentsKma !== 'undefined' ? departmentsKma : []
-  },
-  mg: {
-    name: "PT Mahkota Group, Tbk",
-    departments: typeof departmentsMg !== 'undefined' ? departmentsMg : []
-  },
-  mul: {
-    name: "PT Mutiara Unggul Lestari",
-    departments: typeof departmentsMul !== 'undefined' ? departmentsMul : []
-  },
   bimp: {
     name: "PT Berlian Inti Mekar - Palembang",
-    departments: typeof departmentsBimp !== 'undefined' ? departmentsBimp : []
+    departments: typeof departmentsBimp !== "undefined" ? departmentsBimp : [],
   },
   bims: {
     name: "PT Berlian Inti Mekar - Siak",
-    departments: typeof departmentsBims !== 'undefined' ? departmentsBims : []
+    departments: typeof departmentsBims !== "undefined" ? departmentsBims : [],
   },
   bimr: {
     name: "PT Berlian Inti Mekar - Rengat",
-    departments: typeof departmentsBimr !== 'undefined' ? departmentsBimr : []
+    departments: typeof departmentsBimr !== "undefined" ? departmentsBimr : [],
+  },
+  kpnj: {
+    name: "PT Karya Pratama NiagaJaya",
+    departments: typeof departmentsKpnj !== "undefined" ? departmentsKpnj : [],
+  },
+  isa: {
+    name: "PT Intan Sejati Andalan",
+    departments: typeof departmentsIsa !== "undefined" ? departmentsIsa : [],
+  },
+  isaref: {
+    name: "PT Intan Sejati Andalan - Refinery",
+    departments:
+      typeof departmentsIsaref !== "undefined" ? departmentsIsaref : [],
+  },
+  kma: {
+    name: "PT Karya Mitra Andalan",
+    departments: typeof departmentsKma !== "undefined" ? departmentsKma : [],
+  },
+  mg: {
+    name: "PT Mahkota Group, Tbk",
+    departments: typeof departmentsMg !== "undefined" ? departmentsMg : [],
+  },
+  mul: {
+    name: "PT Mutiara Unggul Lestari",
+    departments: typeof departmentsMul !== "undefined" ? departmentsMul : [],
   },
   dpa: {
     name: "PT Dumai Paricipta Abadi",
-    departments: typeof departmentsDpa !== 'undefined' ? departmentsDpa : []
-  }
+    departments: typeof departmentsDpa !== "undefined" ? departmentsDpa : [],
+  },
 };
 
 function loadSBUData() {
   const deptSelect = document.getElementById("dept");
-  deptSelect.innerHTML = ''; // Kosongkan pilihan departemen
+  deptSelect.innerHTML = ""; // Kosongkan pilihan departemen
 
-  const checkboxes = document.querySelectorAll('#sbuCheckboxes input[type="checkbox"]:checked');
+  const checkboxes = document.querySelectorAll(
+    '#sbuCheckboxes input[type="checkbox"]:checked'
+  );
   let selectedDepartments = [];
 
-  checkboxes.forEach(checkbox => {
+  checkboxes.forEach((checkbox) => {
     const sbuKey = checkbox.value;
     if (sbuData[sbuKey] && sbuData[sbuKey].departments) {
-      selectedDepartments = selectedDepartments.concat(sbuData[sbuKey].departments);
+      selectedDepartments = selectedDepartments.concat(
+        sbuData[sbuKey].departments
+      );
     }
   });
 
   // Jika tidak ada checkbox yang dipilih, default ke KPNJ
   if (selectedDepartments.length === 0) {
-    selectedDepartments = sbuData.kpnj.departments;
-    document.querySelector('#sbuCheckboxes input[value="kpnj"]').checked = true;
+    selectedDepartments = sbuData.bimr.departments;
+    document.querySelector('#sbuCheckboxes input[value="bimr"]').checked = true;
   }
 
-  selectedDepartments.forEach(dept => {
+  selectedDepartments.forEach((dept) => {
     const option = document.createElement("option");
     option.value = dept.label;
     option.textContent = `${dept.code}: ${dept.label}`;
@@ -77,12 +82,18 @@ function loadSBUData() {
 }
 
 const bulan = [
-  ["2025-01-01", "2025-01-31"], ["2025-02-01", "2025-02-28"],
-  ["2025-03-01", "2025-03-31"], ["2025-04-01", "2025-04-30"],
-  ["2025-05-01", "2025-05-31"], ["2025-06-01", "2025-06-30"],
-  ["2025-07-01", "2025-07-31"], ["2025-08-01", "2025-08-31"],
-  ["2025-09-01", "2025-09-30"], ["2025-10-01", "2025-10-31"],
-  ["2025-11-01", "2025-11-30"], ["2025-12-01", "2025-12-31"]
+  ["2025-01-01", "2025-01-31"],
+  ["2025-02-01", "2025-02-28"],
+  ["2025-03-01", "2025-03-31"],
+  ["2025-04-01", "2025-04-30"],
+  ["2025-05-01", "2025-05-31"],
+  ["2025-06-01", "2025-06-30"],
+  ["2025-07-01", "2025-07-31"],
+  ["2025-08-01", "2025-08-31"],
+  ["2025-09-01", "2025-09-30"],
+  ["2025-10-01", "2025-10-31"],
+  ["2025-11-01", "2025-11-30"],
+  ["2025-12-01", "2025-12-31"],
 ];
 
 function filterDepts() {
@@ -110,26 +121,25 @@ function checkMismatch() {
   const tidakDikenal = [];
   const namaBerbeda = [];
   const codePositions = {};
-  
+
   // Reset global state
   filteredLines = [];
   overrideWithInputName = {};
-  duplicateCoaByDept = {}; 
+  duplicateCoaByDept = {};
 
   const dept = document.getElementById("dept").value.trim();
   if (!duplicateCoaByDept[dept]) {
-      duplicateCoaByDept[dept] = {};
+    duplicateCoaByDept[dept] = {};
   }
 
   inputLines.forEach((line, idx) => {
     const [code, name, ...values] = line.split("\t").map((v) => v.trim());
 
     if (!codePositions[code]) {
-        codePositions[code] = { positions: [], lines: [] };
+      codePositions[code] = { positions: [], lines: [] };
     }
     codePositions[code].positions.push(idx + 1);
     codePositions[code].lines.push({ line, name });
-
 
     if (code.endsWith(".00") || !refMap.has(code)) {
       tidakDikenal.push(`${code}\t${name}`);
@@ -145,14 +155,14 @@ function checkMismatch() {
   });
 
   for (const code in codePositions) {
-      if (codePositions[code].positions.length > 1) {
-          if (!duplicateCoaByDept[dept][code]) {
-              duplicateCoaByDept[dept][code] = {
-                  name: codePositions[code].lines[0].name, // Ambil nama dari kemunculan pertama
-                  positions: codePositions[code].positions
-              };
-          }
+    if (codePositions[code].positions.length > 1) {
+      if (!duplicateCoaByDept[dept][code]) {
+        duplicateCoaByDept[dept][code] = {
+          name: codePositions[code].lines[0].name, // Ambil nama dari kemunculan pertama
+          positions: codePositions[code].positions,
+        };
       }
+    }
   }
 
   document.getElementById("fullMismatch").textContent = tidakDikenal.join("\n");
@@ -171,84 +181,94 @@ function checkMismatch() {
     `;
     mismatchDiv.appendChild(item);
   });
-  
-displayDuplicateCoa();
+
+  displayDuplicateCoa();
   generatePivotTable();
 }
 
 function displayDuplicateCoa() {
-    const container = document.getElementById('duplicate-list-container');
-    const saveBtn = document.getElementById('saveDuplicatesBtn');
-    container.innerHTML = '';
-    let hasDuplicates = false;
+  const container = document.getElementById("duplicate-list-container");
+  const saveBtn = document.getElementById("saveDuplicatesBtn");
+  container.innerHTML = "";
+  let hasDuplicates = false;
 
-    for (const dept in duplicateCoaByDept) {
-        const codes = Object.keys(duplicateCoaByDept[dept]);
-        if (codes.length > 0) {
-            hasDuplicates = true;
-            const deptHeader = document.createElement('h4');
-            deptHeader.textContent = `Departemen: ${dept}`;
-            container.appendChild(deptHeader);
+  for (const dept in duplicateCoaByDept) {
+    const codes = Object.keys(duplicateCoaByDept[dept]);
+    if (codes.length > 0) {
+      hasDuplicates = true;
+      const deptHeader = document.createElement("h4");
+      deptHeader.textContent = `Departemen: ${dept}`;
+      container.appendChild(deptHeader);
 
-            const list = document.createElement('ul');
-            codes.forEach(code => {
-                const item = document.createElement('li');
-                const info = duplicateCoaByDept[dept][code];
-                item.innerHTML = `<b>${code} - ${info.name}</b> (ganda di baris: ${info.positions.join(', ')})`;
-                list.appendChild(item);
-            });
-            container.appendChild(list);
-        }
+      const list = document.createElement("ul");
+      codes.forEach((code) => {
+        const item = document.createElement("li");
+        const info = duplicateCoaByDept[dept][code];
+        item.innerHTML = `<b>${code} - ${
+          info.name
+        }</b> (ganda di baris: ${info.positions.join(", ")})`;
+        list.appendChild(item);
+      });
+      container.appendChild(list);
     }
+  }
 
-    if (hasDuplicates) {
-        saveBtn.style.display = 'block';
-    } else {
-        saveBtn.style.display = 'none';
-    }
+  if (hasDuplicates) {
+    saveBtn.style.display = "block";
+  } else {
+    saveBtn.style.display = "none";
+  }
 }
 
 async function saveDuplicatesToServer() {
-    const dataToSave = [];
-    for (const department in duplicateCoaByDept) {
-        const duplicates = Object.entries(duplicateCoaByDept[department]).map(([code, info]) => ({
-            coa: code,
-            name: info.name,
-            positions: info.positions
-        }));
+  const dataToSave = [];
+  for (const department in duplicateCoaByDept) {
+    const duplicates = Object.entries(duplicateCoaByDept[department]).map(
+      ([code, info]) => ({
+        coa: code,
+        name: info.name,
+        positions: info.positions,
+      })
+    );
 
-        if (duplicates.length > 0) {
-            dataToSave.push({
-                department,
-                duplicates
-            });
-        }
+    if (duplicates.length > 0) {
+      const selectedSBU = getSelectedSBU();
+      const sbuName = selectedSBU.name;
+
+      dataToSave.push({
+        sbu: sbuName,
+        department,
+        duplicates,
+      });
     }
+  }
 
-    if (dataToSave.length === 0) {
-        alert('Tidak ada data duplikat untuk disimpan.');
-        return;
+  if (dataToSave.length === 0) {
+    alert("Tidak ada data duplikat untuk disimpan.");
+    return;
+  }
+
+  try {
+    for (const entry of dataToSave) {
+      const response = await fetch("http://localhost:3000/duplicates", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(entry),
+      });
+
+      if (!response.ok) {
+        throw new Error(
+          `Gagal menyimpan data untuk departemen ${entry.department}. Status: ${response.status}`
+        );
+      }
     }
-
-    try {
-        for (const entry of dataToSave) {
-            const response = await fetch('http://localhost:3000/duplicates', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                },
-                body: JSON.stringify(entry),
-            });
-
-            if (!response.ok) {
-                throw new Error(`Gagal menyimpan data untuk departemen ${entry.department}. Status: ${response.status}`);
-            }
-        }
-        alert('✅ Data COA ganda berhasil disimpan ke server!');
-    } catch (error) {
-        console.error('Error saving duplicates:', error);
-        alert(`❌ Terjadi kesalahan saat menyimpan data: ${error.message}`);
-    }
+    alert("✅ Data COA ganda berhasil disimpan ke server!");
+  } catch (error) {
+    console.error("Error saving duplicates:", error);
+    alert(`❌ Terjadi kesalahan saat menyimpan data: ${error.message}`);
+  }
 }
 
 function toggleRemove(index, checked) {
@@ -272,8 +292,10 @@ function generateFiltered() {
 }
 
 function getSelectedSBU() {
-    const selectedCheckbox = document.querySelector('#sbuCheckboxes input[type="checkbox"]:checked');
-    return selectedCheckbox ? sbuData[selectedCheckbox.value] : sbuData.kpnj; // Default to KPNJ
+  const selectedCheckbox = document.querySelector(
+    '#sbuCheckboxes input[type="checkbox"]:checked'
+  );
+  return selectedCheckbox ? sbuData[selectedCheckbox.value] : sbuData.kpnj; // Default to KPNJ
 }
 
 function generatePivotTable() {
@@ -281,14 +303,16 @@ function generatePivotTable() {
   Accounts.forEach((acc) => refMap.set(acc.code, acc.name));
 
   const dept = document.getElementById("dept").value.trim();
-  const lines = filteredLines.filter(item => !item.remove).map(item => item.line);
-  
+  const lines = filteredLines
+    .filter((item) => !item.remove)
+    .map((item) => item.line);
+
   const selectedSBU = getSelectedSBU();
   const company = selectedSBU.name;
 
   const budgetName = `Budget ${company} 2025-${dept}`;
-  const startDate = '2025-01-01';
-  const endDate = '2025-12-31';
+  const startDate = "2025-01-01";
+  const endDate = "2025-12-31";
 
   let result = `Budget Name\tStart Date\tEnd Date\tCompany\tBudget Lines/Budgetary Position\tBudget Lines/Analytic Account\tBudget Lines/Start Date\tBudget Lines/End Date\tBudget Lines/Planned Amount\n`;
   let isFirstResultLine = true;
@@ -296,51 +320,68 @@ function generatePivotTable() {
   const pivotData = {};
 
   for (let i = 0; i < lines.length; i++) {
-      const line = lines[i];
-      const match = line.match(/^([^\t]+)\t([^\t]+)\t(.+)$/);
-      if (!match) continue;
+    const line = lines[i];
+    const match = line.match(/^([^\t]+)\t([^\t]+)\t(.+)$/);
+    if (!match) continue;
 
-      const kode = match[1].trim();
-      let akun = match[2].trim();
-      let values = match[3].split("\t").map((v) => v.trim());
+    const kode = match[1].trim();
+    let akun = match[2].trim();
+    let values = match[3].split("\t").map((v) => v.trim());
 
-      if (kode.endsWith(".00")) continue;
+    if (kode.endsWith(".00")) continue;
 
-      if (refMap.has(kode) && overrideWithInputName[i] === false) {
-          akun = refMap.get(kode);
+    if (refMap.has(kode) && overrideWithInputName[i] === false) {
+      akun = refMap.get(kode);
+    }
+
+    if (!pivotData[kode]) {
+      pivotData[kode] = {
+        name: akun,
+        values: Array(12).fill(0),
+        total: 0,
+      };
+    }
+
+    for (let j = 0; j < 12; j++) {
+      const val = values[j] || "";
+      const cleaned = val
+        .replace(/\./g, "")
+        .replace(/,(?=\d{3})/g, "")
+        .replace(/,00$/, "")
+        .replace(/\s/g, "");
+      let number = parseInt(cleaned || "0") || 0;
+      number = -number;
+
+      const [tglAwal, tglAkhir] = bulan[j];
+      // const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
+      const analyticAccount = `${dept}`;
+
+      if (isFirstResultLine) {
+        result += `${budgetName}\t${startDate}\t${endDate}\t${company}\t${akun}\t${analyticAccount}\t${tglAwal}\t${tglAkhir}\t${number}\r\n`;
+        isFirstResultLine = false;
+      } else {
+        result += `\t\t\t\t${akun}\t${analyticAccount}\t${tglAwal}\t${tglAkhir}\t${number}\r\n`;
       }
 
-      if (!pivotData[kode]) {
-          pivotData[kode] = {
-              name: akun,
-              values: Array(12).fill(0),
-              total: 0
-          };
-      }
-
-      for (let j = 0; j < 12; j++) {
-          const val = values[j] || "";
-          const cleaned = val.replace(/\./g, "").replace(/,(?=\d{3})/g, '').replace(/,00$/, "").replace(/\s/g, "");
-          let number = parseInt(cleaned || "0") || 0;
-          number = -number;
-
-          const [tglAwal, tglAkhir] = bulan[j];
-          // const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
-          const analyticAccount = `${dept}`;
-
-          if (isFirstResultLine) {
-              result += `${budgetName}\t${startDate}\t${endDate}\t${company}\t${akun}\t${analyticAccount}\t${tglAwal}\t${tglAkhir}\t${number}\r\n`;
-              isFirstResultLine = false;
-          } else {
-              result += `\t\t\t\t${akun}\t${analyticAccount}\t${tglAwal}\t${tglAkhir}\t${number}\r\n`;
-          }
-
-          pivotData[kode].values[j] += number;
-          pivotData[kode].total += number;
-      }
+      pivotData[kode].values[j] += number;
+      pivotData[kode].total += number;
+    }
   }
 
-  const monthFullHeaders = ["JANUARI", "FEBRUARI", "MARET", "APRIL", "MEI", "JUNI", "JULI", "AGUSTUS", "SEPTEMBER", "OKTOBER", "NOVEMBER", "DESEMBER"];
+  const monthFullHeaders = [
+    "JANUARI",
+    "FEBRUARI",
+    "MARET",
+    "APRIL",
+    "MEI",
+    "JUNI",
+    "JULI",
+    "AGUSTUS",
+    "SEPTEMBER",
+    "OKTOBER",
+    "NOVEMBER",
+    "DESEMBER",
+  ];
 
   let tableResult = `
     <table class="o_account_reports_table">
@@ -348,7 +389,7 @@ function generatePivotTable() {
         <tr style="background-color: yellow; font-weight: bold;">
           <th>ACC. NO</th>
           <th>ACC. NAME</th>
-          ${monthFullHeaders.map(h => `<th>${h}</th>`).join('')}
+          ${monthFullHeaders.map((h) => `<th>${h}</th>`).join("")}
           <th>TOTAL</th>
         </tr>
       </thead>
@@ -359,32 +400,38 @@ function generatePivotTable() {
   let grandTotal = 0;
 
   const formatNumber = (num) => {
-      if (num === 0) return '-';
-      return new Intl.NumberFormat('de-DE').format(num);
+    if (num === 0) return "-";
+    return new Intl.NumberFormat("de-DE").format(num);
   };
 
   const sortedKodes = Object.keys(pivotData).sort();
 
   for (const kode of sortedKodes) {
-      const data = pivotData[kode];
-      tableResult += `
+    const data = pivotData[kode];
+    tableResult += `
         <tr>
           <td>${kode}</td>
           <td>${data.name}</td>
-          ${data.values.map((val, i) => {
+          ${data.values
+            .map((val, i) => {
               monthlyTotals[i] += val;
               return `<td class="number">${formatNumber(val)}</td>`;
-          }).join('')}
-          <td class="number" style="font-weight: bold;">${formatNumber(data.total)}</td>
+            })
+            .join("")}
+          <td class="number" style="font-weight: bold;">${formatNumber(
+            data.total
+          )}</td>
         </tr>
       `;
-      grandTotal += data.total;
+    grandTotal += data.total;
   }
 
   tableResult += `
     <tr style="background-color: yellow; font-weight: bold;">
       <td colspan="2">TOTAL</td>
-      ${monthlyTotals.map(total => `<td class="number">${formatNumber(total)}</td>`).join('')}
+      ${monthlyTotals
+        .map((total) => `<td class="number">${formatNumber(total)}</td>`)
+        .join("")}
       <td class="number">${formatNumber(grandTotal)}</td>
     </tr>
   `;
@@ -399,13 +446,17 @@ function generateMonthlyReport() {
   Accounts.forEach((acc) => refMap.set(acc.code, acc.name));
 
   const dept = document.getElementById("dept").value.trim();
-  const lines = filteredLines.filter(item => !item.remove).map(item => item.line);
-  
+  const lines = filteredLines
+    .filter((item) => !item.remove)
+    .map((item) => item.line);
+
   const selectedSBU = getSelectedSBU();
   const company = selectedSBU.name;
-  const budgetName = `Budget ${company.split(' ')[1]} 2025-${dept.split(': ')[1]}`;
-  const startDate = '2025-01-01';
-  const endDate = '2025-12-31';
+  const budgetName = `Budget ${company.split(" ")[1]} 2025-${
+    dept.split(": ")[1]
+  }`;
+  const startDate = "2025-01-01";
+  const endDate = "2025-12-31";
 
   let result = `Budget Name\tStart Date\tEnd Date\tCompany\tBudget Lines/Budgetary Position\tBudget Lines/Analytic Account\tBudget Lines/Start Date\tBudget Lines/End Date\tBudget Lines/Planned Amount\n`;
 
@@ -414,59 +465,75 @@ function generateMonthlyReport() {
   const monthlyRecords = {};
 
   for (let i = 0; i < lines.length; i++) {
-      const line = lines[i];
-      const match = line.match(/^([^\t]+)\t([^\t]+)\t(.+)$/);
-      if (!match) continue;
+    const line = lines[i];
+    const match = line.match(/^([^\t]+)\t([^\t]+)\t(.+)$/);
+    if (!match) continue;
 
-      const kode = match[1].trim();
-      let akun = match[2].trim();
-      let values = match[3].split("\t").map((v) => v.trim());
+    const kode = match[1].trim();
+    let akun = match[2].trim();
+    let values = match[3].split("\t").map((v) => v.trim());
 
-      if (kode.endsWith(".00")) continue;
+    if (kode.endsWith(".00")) continue;
 
-      if (refMap.has(kode) && overrideWithInputName[i] === false) {
-          akun = refMap.get(kode);
+    if (refMap.has(kode) && overrideWithInputName[i] === false) {
+      akun = refMap.get(kode);
+    }
+
+    for (let j = 0; j < 12; j++) {
+      const val = values[j] || "";
+      const cleaned = val
+        .replace(/\./g, "")
+        .replace(/,(?=\d{3})/g, "")
+        .replace(/,00$/, "")
+        .replace(/\s/g, "");
+      let number = parseInt(cleaned || "0") || 0;
+
+      if (number === 0) continue;
+
+      number = -number;
+
+      const [tglAwal, tglAkhir] = bulan[j];
+      // const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
+      const analyticAccount = `${dept}`;
+
+      if (isFirstLine) {
+        result += `${budgetName}\t${startDate}\t${endDate}\t${company}\t${akun}\t${analyticAccount}\t${tglAwal}\t${tglAkhir}\t${number}\n`;
+        isFirstLine = false;
+      } else {
+        result += `\t\t\t\t${akun}\t${analyticAccount}\t${tglAwal}\t${tglAkhir}\t${number}\n`;
       }
 
-      for (let j = 0; j < 12; j++) {
-          const val = values[j] || "";
-          const cleaned = val.replace(/\./g, "").replace(/,(?=\d{3})/g, '').replace(/,00$/, "").replace(/\s/g, "");
-          let number = parseInt(cleaned || "0") || 0;
-
-          if (number === 0) continue;
-
-          number = -number;
-
-          const [tglAwal, tglAkhir] = bulan[j];
-          // const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
-          const analyticAccount = `${dept}`;
-
-
-          if (isFirstLine) {
-              result += `${budgetName}\t${startDate}\t${endDate}\t${company}\t${akun}\t${analyticAccount}\t${tglAwal}\t${tglAkhir}\t${number}\n`;
-              isFirstLine = false;
-          } else {
-              result += `\t\t\t\t${akun}\t${analyticAccount}\t${tglAwal}\t${tglAkhir}\t${number}\n`;
-          }
-
-          if (!monthlyRecords[j]) {
-              monthlyRecords[j] = [];
-          }
-          monthlyRecords[j].push({
-              division: dept,
-              accountCode: kode,
-              accountName: akun,
-              anggaran: 0, // Placeholder data
-              saldo: number,
-              achievement: '0,00' // Placeholder data
-          });
+      if (!monthlyRecords[j]) {
+        monthlyRecords[j] = [];
       }
+      monthlyRecords[j].push({
+        division: dept,
+        accountCode: kode,
+        accountName: akun,
+        anggaran: 0, // Placeholder data
+        saldo: number,
+        achievement: "0,00", // Placeholder data
+      });
+    }
   }
 
-  const monthFullNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  const monthFullNames = [
+    "January",
+    "February",
+    "March",
+    "April",
+    "May",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December",
+  ];
   const formatNumber = (num) => {
-      if (num === 0) return '0';
-      return new Intl.NumberFormat('de-DE').format(num);
+    if (num === 0) return "0";
+    return new Intl.NumberFormat("de-DE").format(num);
   };
 
   let tableResult = `
@@ -484,17 +551,24 @@ function generateMonthlyReport() {
       <tbody>
   `;
 
-  const sortedMonthIndexes = Object.keys(monthlyRecords).map(Number).sort((a, b) => a - b);
+  const sortedMonthIndexes = Object.keys(monthlyRecords)
+    .map(Number)
+    .sort((a, b) => a - b);
 
   for (const monthIndex of sortedMonthIndexes) {
-      const records = monthlyRecords[monthIndex];
-      const monthName = `${monthFullNames[monthIndex]} 2025`;
+    const records = monthlyRecords[monthIndex];
+    const monthName = `${monthFullNames[monthIndex]} 2025`;
 
-      const monthTotalSaldo = records.reduce((sum, r) => sum + r.saldo, 0);
-      const monthTotalAnggaran = records.reduce((sum, r) => sum + r.anggaran, 0);
-      const monthTotalAchievement = monthTotalAnggaran !== 0 ? ((monthTotalSaldo / monthTotalAnggaran) * 100).toFixed(2).replace('.', ',') : '0,00';
+    const monthTotalSaldo = records.reduce((sum, r) => sum + r.saldo, 0);
+    const monthTotalAnggaran = records.reduce((sum, r) => sum + r.anggaran, 0);
+    const monthTotalAchievement =
+      monthTotalAnggaran !== 0
+        ? ((monthTotalSaldo / monthTotalAnggaran) * 100)
+            .toFixed(2)
+            .replace(".", ",")
+        : "0,00";
 
-      tableResult += `
+    tableResult += `
         <tr class="o_account_reports_header" style="font-weight: bold; background-color: #f2f2f2;">
           <td colspan="3">${monthName} (${records.length})</td>
           <td class="number">${formatNumber(monthTotalAnggaran)}</td>
@@ -503,10 +577,10 @@ function generateMonthlyReport() {
         </tr>
       `;
 
-      records.sort((a, b) => a.accountCode.localeCompare(b.accountCode));
+    records.sort((a, b) => a.accountCode.localeCompare(b.accountCode));
 
-      for (const record of records) {
-          tableResult += `
+    for (const record of records) {
+      tableResult += `
             <tr>
               <td>${record.division}</td>
               <td>${record.accountCode}</td>
@@ -516,7 +590,7 @@ function generateMonthlyReport() {
               <td class="number">${record.achievement}</td>
             </tr>
           `;
-      }
+    }
   }
 
   tableResult += `</tbody></table>`;
@@ -543,8 +617,8 @@ function exportToExcel() {
     return;
   }
 
-  const lines = outputText.split('\n');
-  const data = lines.map(line => line.split('\t'));
+  const lines = outputText.split("\n");
+  const data = lines.map((line) => line.split("\t"));
 
   const wb = XLSX.utils.book_new();
   const ws = XLSX.utils.aoa_to_sheet(data);
@@ -567,53 +641,60 @@ function generateBudgetLines() {
   Accounts.forEach((acc) => refMap.set(acc.code, acc.name));
 
   const dept = document.getElementById("dept").value.trim();
-  const lines = filteredLines.filter(item => !item.remove).map(item => item.line);
-  
+  const lines = filteredLines
+    .filter((item) => !item.remove)
+    .map((item) => item.line);
+
   const selectedSBU = getSelectedSBU();
   const company = selectedSBU.name;
-  const budgetName = `Budget ${company.split(' ')[1]} 2025-${dept.split(': ')[1]}`;
-  const startDate = '2025-01-01';
-  const endDate = '2025-12-31';
+  const budgetName = `Budget ${company.split(" ")[1]} 2025-${
+    dept.split(": ")[1]
+  }`;
+  const startDate = "2025-01-01";
+  const endDate = "2025-12-31";
 
   let result = `Budget Name\tStart Date\tEnd Date\tCompany\tBudget Lines/Budgetary Position\tBudget Lines/Analytic Account\tBudget Lines/Start Date\tBudget Lines/End Date\tBudget Lines/Planned Amount\n`;
 
   let isFirstLine = true;
 
   for (let i = 0; i < lines.length; i++) {
-      const line = lines[i];
-      const match = line.match(/^([^\t]+)\t([^\t]+)\t(.+)$/);
-      if (!match) continue;
+    const line = lines[i];
+    const match = line.match(/^([^\t]+)\t([^\t]+)\t(.+)$/);
+    if (!match) continue;
 
-      const kode = match[1].trim();
-      let akun = match[2].trim();
-      let values = match[3].split("\t").map((v) => v.trim());
+    const kode = match[1].trim();
+    let akun = match[2].trim();
+    let values = match[3].split("\t").map((v) => v.trim());
 
-      if (kode.endsWith(".00")) continue;
+    if (kode.endsWith(".00")) continue;
 
-      if (refMap.has(kode) && overrideWithInputName[i] === false) {
-          akun = refMap.get(kode);
+    if (refMap.has(kode) && overrideWithInputName[i] === false) {
+      akun = refMap.get(kode);
+    }
+
+    for (let j = 0; j < 12; j++) {
+      const val = values[j] || "";
+      const cleaned = val
+        .replace(/\./g, "")
+        .replace(/,(?=\d{3})/g, "")
+        .replace(/,00$/, "")
+        .replace(/\s/g, "");
+      let number = parseInt(cleaned || "0") || 0;
+
+      if (number === 0) continue;
+
+      number = -number;
+
+      // const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
+      const analyticAccount = `${dept}`;
+
+      if (isFirstLine) {
+        result += `${budgetName}\t${startDate}\t${endDate}\t${company}\t${akun}\t${analyticAccount}\t${bulan[j][0]}\t${bulan[j][1]}\t${number}\n`;
+        isFirstLine = false;
+      } else {
+        result += `\t\t\t\t${akun}\t${analyticAccount}\t${bulan[j][0]}\t${bulan[j][1]}\t${number}\n`;
       }
-
-      for (let j = 0; j < 12; j++) {
-          const val = values[j] || "";
-          const cleaned = val.replace(/\./g, "").replace(/,(?=\d{3})/g, '').replace(/,00$/, "").replace(/\s/g, "");
-          let number = parseInt(cleaned || "0") || 0;
-
-          if (number === 0) continue;
-
-          number = -number;
-
-          // const analyticAccount = `${company.split(' ')[0]} MILL: ${dept}: GENERAL`;
-          const analyticAccount = `${dept}`;
-
-
-          if (isFirstLine) {
-              result += `${budgetName}\t${startDate}\t${endDate}\t${company}\t${akun}\t${analyticAccount}\t${bulan[j][0]}\t${bulan[j][1]}\t${number}\n`;
-              isFirstLine = false;
-          } else {
-              result += `\t\t\t\t${akun}\t${analyticAccount}\t${bulan[j][0]}\t${bulan[j][1]}\t${number}\n`;
-          }
-      }
+    }
   }
 
   document.getElementById("output").textContent = result.trim();
@@ -621,48 +702,52 @@ function generateBudgetLines() {
 }
 
 async function markCurrentTaskAsCompleted() {
-    const selectedSBU = getSelectedSBU();
-    const companyName = selectedSBU.name;
-    const departmentName = document.getElementById("dept").value.trim();
+  const selectedSBU = getSelectedSBU();
+  const companyName = selectedSBU.name;
+  const departmentName = document.getElementById("dept").value.trim();
 
-    if (!companyName || !departmentName) {
-        alert("Pilih SBU dan Departemen terlebih dahulu.");
-        return;
+  if (!companyName || !departmentName) {
+    alert("Pilih SBU dan Departemen terlebih dahulu.");
+    return;
+  }
+
+  const dataToPost = {
+    sbu: companyName,
+    department: departmentName,
+    timestamp: new Date().toISOString(),
+  };
+
+  try {
+    const response = await fetch("http://localhost:3000/completed_tasks", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(dataToPost),
+    });
+
+    if (response.ok) {
+      alert(
+        `✅ Tugas untuk SBU: ${companyName}, Departemen: ${departmentName} berhasil ditandai sebagai selesai!`
+      );
+    } else {
+      throw new Error(
+        `Gagal menandai tugas selesai. Status: ${response.status}`
+      );
     }
-
-    const dataToPost = {
-        sbu: companyName,
-        department: departmentName,
-        timestamp: new Date().toISOString()
-    };
-
-    try {
-        const response = await fetch('http://localhost:3000/completed_tasks', {
-            method: 'POST',
-            headers: {
-                'Content-Type': 'application/json',
-            },
-            body: JSON.stringify(dataToPost),
-        });
-
-        if (response.ok) {
-            alert(`✅ Tugas untuk SBU: ${companyName}, Departemen: ${departmentName} berhasil ditandai sebagai selesai!`);
-        } else {
-            throw new Error(`Gagal menandai tugas selesai. Status: ${response.status}`);
-        }
-    } catch (error) {
-        console.error('Error marking task as completed:', error);
-        alert(`❌ Terjadi kesalahan saat menandai tugas selesai: ${error.message}`);
-    }
+  } catch (error) {
+    console.error("Error marking task as completed:", error);
+    alert(`❌ Terjadi kesalahan saat menandai tugas selesai: ${error.message}`);
+  }
 }
 
 // Initial population
-document.addEventListener('DOMContentLoaded', (event) => {
-    loadSBUData();
-    checkMismatch();
-    generateFiltered();
-    generatePivotTable();
-    document.getElementById('saveDuplicatesBtn').addEventListener('click', saveDuplicatesToServer);
+document.addEventListener("DOMContentLoaded", (event) => {
+  loadSBUData();
+  checkMismatch();
+  generateFiltered();
+  generatePivotTable();
+  document
+    .getElementById("saveDuplicatesBtn")
+    .addEventListener("click", saveDuplicatesToServer);
 });
-
-
