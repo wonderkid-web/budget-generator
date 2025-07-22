@@ -116,7 +116,24 @@ function checkMismatch() {
   const refMap = new Map();
   Accounts.forEach((acc) => refMap.set(acc.code, acc.name));
 
-  const inputLines = document.getElementById("input").value.trim().split("\n");
+  const originalInputLines = document
+    .getElementById("input")
+    .value.trim()
+    .split("\n");
+
+  const inputLines = originalInputLines.filter((line) => {
+    const code = line.split("\t")[0].trim();
+    const lastDotIndex = code.lastIndexOf('.');
+    if (lastDotIndex === -1) {
+      return true; // Keep if no dot
+    }
+    const lastPart = code.substring(lastDotIndex + 1);
+    if (!/^\d+$/.test(lastPart)) {
+        return true; // Keep if last part is not a number.
+    }
+    const numericValue = parseInt(lastPart, 10);
+    return numericValue !== 0;
+  });
 
   const tidakDikenal = [];
   const namaBerbeda = [];
