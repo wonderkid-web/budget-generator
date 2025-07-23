@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>COA Tidak Dikenal Tersimpan</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="header-content">
+        <h1>List COA Tidak Dikenal Tersimpan</h1>
+      </div>
+    </header>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="duplicates.html">Dept. Bermasalah</a></li>
+        <li><a href="completed.html">Tugas Selesai</a></li>
+        <li><a href="blank_nominals.html">COA Nominal Kosong</a></li>
+        <li><a href="unknown_coa.html">COA Tidak Dikenal</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <div class="column card">
+        <div class="filter-section">
+          <label for="sbuFilter">Filter berdasarkan SBU:</label>
+          <select id="sbuFilter" onchange="filterUnknownCoa()"></select>
+        </div>
+        <div id="unknown-coa-list-container">
+          <!-- Data COA tidak dikenal akan ditampilkan di sini oleh JavaScript -->
+          <p>Memuat data...</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="unknown_coa.js"></script>
+  </body>
+</html>

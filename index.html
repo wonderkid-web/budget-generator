@@ -22,6 +22,7 @@
       <li><a href="duplicates.html">Dept. Bermasalah</a></li>
       <li><a href="completed.html">Tugas Selesai</a></li>
       <li><a href="blank_nominals.html">COA Nominal Kosong</a></li>
+      <li><a href="unknown_coa.html">COA Tidak Dikenal</a></li>
     </ul>
   </nav>
 
@@ -101,8 +102,9 @@
         <button class="tab-btn" onclick="showTab('tab5')">📊 Tabel</button>
       </div>
       <div class="tab-content" id="tab1">
-        <h3>❌ List Kode COA yang Tidak Dikenal/Salah Input</h3>
+        <h3>❌ List Kode COA yang Tidak ada di Database Odoo</h3>
         <pre id="fullMismatch"></pre>
+        <button id="saveUnknownCoaBtn" style="margin-top: 15px; background-color: lightblue;">Simpan COA Tidak Dikenal</button>
       </div>
       <div class="tab-content" id="tab2" style="display:none;">
         <h3>⚠️ List COA yang tidak syncron dengan Odoo</h3>

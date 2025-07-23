@@ -1,6 +1,7 @@
 let filteredLines = [];
 let overrideWithInputName = {};
 let duplicateCoaByDept = {};
+let ignoredDuplicateCoa = {}; // key: dept, value: Set of COA code
 
 const sbuData = {
   bimp: {
@@ -189,13 +190,7 @@ function checkMismatch() {
   namaBerbeda.forEach((m) => {
     const item = document.createElement("div");
     item.className = "mismatch-item";
-    item.innerHTML = `
-      <input type="checkbox" data-index="${m.index}" onchange="toggleRemove(${m.index}, this.checked)"> Hapus baris ini<br>
-      <label><input type="checkbox" onchange="toggleNameOverride(${m.index}, this.checked)"> Gunakan nama input (bukan nama referensi)</label>
-      <div><b>${m.code}</b></div>
-      <div>Nama input: ${m.inputName}</div>
-      <div>Nama referensi: ${m.refName}</div>
-    `;
+    item.innerHTML = `\n      <input type="checkbox" data-index="${m.index}" onchange="toggleRemove(${m.index}, this.checked)"> Hapus baris ini<br>\n      <label><input type="checkbox" onchange="toggleNameOverride(${m.index}, this.checked)"> Gunakan nama input (bukan nama referensi)</label>\n      <div><b>${m.code}</b></div>\n      <div>Nama input: ${m.inputName}</div>\n      <div>Nama referensi: ${m.refName}</div>\n    `;
     mismatchDiv.appendChild(item);
   });
 
@@ -221,9 +216,9 @@ function displayDuplicateCoa() {
       codes.forEach((code) => {
         const item = document.createElement("li");
         const info = duplicateCoaByDept[dept][code];
-        item.innerHTML = `<b>${code} - ${
-          info.name
-        }</b> (ganda di baris: ${info.positions.join(", ")})`;
+        // Tambahkan checkbox
+        const checked = ignoredDuplicateCoa[dept] && ignoredDuplicateCoa[dept].has(code);
+        item.innerHTML = `\n          <label>\n            <input type="checkbox" onchange="toggleIgnoreDuplicateCoa('${dept}','${code}', this.checked)" ${checked ? "checked" : ""}>\n            Abaikan\n          </label>\n          <b>${code} - ${info.name}</b> (ganda di baris: ${info.positions.join(", ")})\n        `;
         list.appendChild(item);
       });
       container.appendChild(list);
@@ -298,9 +293,25 @@ function toggleNameOverride(index, checked) {
   overrideWithInputName[index] = checked;
 }
 
+function toggleIgnoreDuplicateCoa(dept, code, checked) {
+  if (!ignoredDuplicateCoa[dept]) ignoredDuplicateCoa[dept] = new Set();
+  if (checked) {
+    ignoredDuplicateCoa[dept].add(code);
+  } else {
+    ignoredDuplicateCoa[dept].delete(code);
+  }
+  generateFiltered();
+  generatePivotTable();
+}
+
 function generateFiltered() {
+  const dept = document.getElementById("dept").value.trim();
+  const ignoredSet = ignoredDuplicateCoa[dept] || new Set();
   const filtered = filteredLines
-    .filter((item) => !item.remove)
+    .filter((item) => {
+      const code = item.line.split("\t")[0].trim();
+      return !item.remove && !ignoredSet.has(code);
+    })
     .map((item) => item.line)
     .join("\n");
   document.getElementById("input").value = filtered;
@@ -320,8 +331,12 @@ function generatePivotTable() {
   Accounts.forEach((acc) => refMap.set(acc.code, acc.name));
 
   const dept = document.getElementById("dept").value.trim();
+  const ignoredSet = ignoredDuplicateCoa[dept] || new Set();
   const lines = filteredLines
-    .filter((item) => !item.remove)
+    .filter((item) => {
+      const code = item.line.split("\t")[0].trim();
+      return !item.remove && !ignoredSet.has(code);
+    })
     .map((item) => item.line);
 
   const selectedSBU = getSelectedSBU();
@@ -400,18 +415,7 @@ function generatePivotTable() {
     "DESEMBER",
   ];
 
-  let tableResult = `
-    <table class="o_account_reports_table">
-      <thead>
-        <tr style="background-color: yellow; font-weight: bold;">
-          <th>ACC. NO</th>
-          <th>ACC. NAME</th>
-          ${monthFullHeaders.map((h) => `<th>${h}</th>`).join("")}
-          <th>TOTAL</th>
-        </tr>
-      </thead>
-      <tbody>
-  `;
+  let tableResult = `\n    <table class="o_account_reports_table">\n      <thead>\n        <tr style="background-color: yellow; font-weight: bold;">\n          <th>ACC. NO</th>\n          <th>ACC. NAME</th>\n          ${monthFullHeaders.map((h) => `<th>${h}</th>`).join("")}\n          <th>TOTAL</th>\n        </tr>\n      </thead>\n      <tbody>\n  `;
 
   const monthlyTotals = Array(12).fill(0);
   let grandTotal = 0;
@@ -425,33 +429,20 @@ function generatePivotTable() {
 
   for (const kode of sortedKodes) {
     const data = pivotData[kode];
-    tableResult += `
-        <tr>
-          <td>${kode}</td>
-          <td>${data.name}</td>
-          ${data.values
+    tableResult += `\n        <tr>\n          <td>${kode}</td>\n          <td>${data.name}</td>\n          ${data.values
             .map((val, i) => {
               monthlyTotals[i] += val;
               return `<td class="number">${formatNumber(val)}</td>`;
             })
-            .join("")}
-          <td class="number" style="font-weight: bold;">${formatNumber(
+            .join("")}\n          <td class="number" style="font-weight: bold;">${formatNumber(
             data.total
-          )}</td>
-        </tr>
-      `;
+          )}</td>\n        </tr>\n      `;
     grandTotal += data.total;
   }
 
-  tableResult += `
-    <tr style="background-color: yellow; font-weight: bold;">
-      <td colspan="2">TOTAL</td>
-      ${monthlyTotals
+  tableResult += `\n    <tr style="background-color: yellow; font-weight: bold;">\n      <td colspan="2">TOTAL</td>\n      ${monthlyTotals
         .map((total) => `<td class="number">${formatNumber(total)}</td>`)
-        .join("")}
-      <td class="number">${formatNumber(grandTotal)}</td>
-    </tr>
-  `;
+        .join("")}\n      <td class="number">${formatNumber(grandTotal)}</td>\n    </tr>\n  `;
 
   tableResult += `</tbody></table>`;
   document.getElementById("output").textContent = result.trim();
@@ -553,20 +544,7 @@ function generateMonthlyReport() {
     return new Intl.NumberFormat("de-DE").format(num);
   };
 
-  let tableResult = `
-    <table class="o_account_reports_table">
-      <thead>
-        <tr>
-          <th>Division</th>
-          <th>Account Code</th>
-          <th>Account Name</th>
-          <th class="number">Anggaran</th>
-          <th class="number">Saldo</th>
-          <th class="number">Achievement (%)</th>
-        </tr>
-      </thead>
-      <tbody>
-  `;
+  let tableResult = `\n    <table class="o_account_reports_table">\n      <thead>\n        <tr>\n          <th>Division</th>\n          <th>Account Code</th>\n          <th>Account Name</th>\n          <th class="number">Anggaran</th>\n          <th class="number">Saldo</th>\n          <th class="number">Achievement (%)</th>\n        </tr>\n      </thead>\n      <tbody>\n  `;
 
   const sortedMonthIndexes = Object.keys(monthlyRecords)
     .map(Number)
@@ -585,28 +563,12 @@ function generateMonthlyReport() {
             .replace(".", ",")
         : "0,00";
 
-    tableResult += `
-        <tr class="o_account_reports_header" style="font-weight: bold; background-color: #f2f2f2;">
-          <td colspan="3">${monthName} (${records.length})</td>
-          <td class="number">${formatNumber(monthTotalAnggaran)}</td>
-          <td class="number">${formatNumber(monthTotalSaldo)}</td>
-          <td class="number">${monthTotalAchievement}</td>
-        </tr>
-      `;
+    tableResult += `\n        <tr class="o_account_reports_header" style="font-weight: bold; background-color: #f2f2f2;">\n          <td colspan="3">${monthName} (${records.length})</td>\n          <td class="number">${formatNumber(monthTotalAnggaran)}</td>\n          <td class="number">${formatNumber(monthTotalSaldo)}</td>\n          <td class="number">${monthTotalAchievement}</td>\n        </tr>\n      `;
 
     records.sort((a, b) => a.accountCode.localeCompare(b.accountCode));
 
     for (const record of records) {
-      tableResult += `
-            <tr>
-              <td>${record.division}</td>
-              <td>${record.accountCode}</td>
-              <td>${record.accountName}</td>
-              <td class="number">${formatNumber(record.anggaran)}</td>
-              <td class="number">${formatNumber(record.saldo)}</td>
-              <td class="number">${record.achievement}</td>
-            </tr>
-          `;
+      tableResult += `\n            <tr>\n              <td>${record.division}</td>\n              <td>${record.accountCode}</td>\n              <td>${record.accountName}</td>\n              <td class="number">${formatNumber(record.anggaran)}</td>\n              <td class="number">${formatNumber(record.saldo)}</td>\n              <td class="number">${record.achievement}</td>\n            </tr>\n          `;
     }
   }
 
@@ -759,6 +721,44 @@ async function markCurrentTaskAsCompleted() {
 }
 
 // Initial population
+async function saveUnknownCoaToServer() {
+  const unknownCoaText = document.getElementById("fullMismatch").textContent.trim();
+  if (!unknownCoaText) {
+    alert("Tidak ada data COA tidak dikenal untuk disimpan.");
+    return;
+  }
+
+  const selectedSBU = getSelectedSBU();
+  const companyName = selectedSBU.name;
+  const departmentName = document.getElementById("dept").value.trim();
+
+  const dataToSave = {
+    sbu: companyName,
+    department: departmentName,
+    timestamp: new Date().toISOString(),
+    unknown_coa_list: unknownCoaText.split('\n').filter(line => line.trim() !== '')
+  };
+
+  try {
+    const response = await fetch("http://localhost:3000/unknown_coa", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(dataToSave),
+    });
+
+    if (response.ok) {
+      alert("✅ Data COA tidak dikenal berhasil disimpan!");
+    } else {
+      throw new Error(`Gagal menyimpan data. Status: ${response.status}`);
+    }
+  } catch (error) {
+    console.error("Error saving unknown COA:", error);
+    alert(`❌ Terjadi kesalahan saat menyimpan data: ${error.message}`);
+  }
+}
+
 document.addEventListener("DOMContentLoaded", (event) => {
   loadSBUData();
   checkMismatch();
@@ -767,4 +767,7 @@ document.addEventListener("DOMContentLoaded", (event) => {
   document
     .getElementById("saveDuplicatesBtn")
     .addEventListener("click", saveDuplicatesToServer);
+  document
+    .getElementById("saveUnknownCoaBtn")
+    .addEventListener("click", saveUnknownCoaToServer);
 });

@@ -29780,6 +29780,10 @@ const Accounts = [
     "name": "BIAYA SEWA"
   },
   {
+    "code": "70.22.00.0000.01",
+    "name": "BIAYA PELATIHAN KARYAWAN"
+  },
+  {
     "code": "70.22.00.0000.02",
     "name": "BIAYA PELATIHAN KARYAWAN"
   },
