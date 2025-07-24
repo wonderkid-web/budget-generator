@@ -124,6 +124,9 @@ function checkMismatch() {
 
   const inputLines = originalInputLines.filter((line) => {
     const code = line.split("\t")[0].trim();
+    if (!code) {
+      return false; // Skip if code is empty
+    }
     const lastDotIndex = code.lastIndexOf('.');
     if (lastDotIndex === -1) {
       return true; // Keep if no dot
@@ -362,7 +365,7 @@ function generatePivotTable() {
 
     if (kode.endsWith(".00")) continue;
 
-    if (refMap.has(kode) && overrideWithInputName[i] === false) {
+        if (refMap.has(kode) && overrideWithInputName[i] !== true) {
       akun = refMap.get(kode);
     }
 
@@ -483,7 +486,7 @@ function generateMonthlyReport() {
 
     if (kode.endsWith(".00")) continue;
 
-    if (refMap.has(kode) && overrideWithInputName[i] === false) {
+        if (refMap.has(kode) && overrideWithInputName[i] !== true) {
       akun = refMap.get(kode);
     }
 
@@ -647,7 +650,7 @@ function generateBudgetLines() {
 
     if (kode.endsWith(".00")) continue;
 
-    if (refMap.has(kode) && overrideWithInputName[i] === false) {
+        if (refMap.has(kode) && overrideWithInputName[i] !== true) {
       akun = refMap.get(kode);
     }
 

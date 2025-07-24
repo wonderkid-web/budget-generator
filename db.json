@@ -1839,17 +1839,115 @@
       "timestamp": "2025-07-23T07:30:32.648Z"
     },
     {
-      "id": "a522",
-      "sbu": "PT Berlian Inti Mekar - Rengat",
-      "department": "PT. BIM-RENGAT (MILL): DIVISI-WAREHOUSE: FUEL STORAGE TANK",
-      "timestamp": "2025-07-23T07:36:04.175Z"
-    },
-    {
       "id": "6484",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-LAB: GENERAL",
       "timestamp": "2025-07-23T07:36:40.231Z"
+    },
+    {
+      "id": "7071",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING SHED/DESPATCH: GENERAL",
+      "timestamp": "2025-07-24T01:41:00.339Z"
+    },
+    {
+      "id": "eef8",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: GENERAL",
+      "timestamp": "2025-07-24T01:45:00.327Z"
+    },
+    {
+      "id": "fbca",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL",
+      "timestamp": "2025-07-24T01:45:44.199Z"
+    },
+    {
+      "id": "4bf9",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: LATHE MACHINE",
+      "timestamp": "2025-07-24T01:46:12.806Z"
+    },
+    {
+      "id": "389b",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: SHAPING MACHINE",
+      "timestamp": "2025-07-24T01:46:56.054Z"
+    },
+    {
+      "id": "6291",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: COMPRESSOR",
+      "timestamp": "2025-07-24T01:47:25.046Z"
+    },
+    {
+      "id": "2622",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: BOR MILLING MACHINE",
+      "timestamp": "2025-07-24T01:49:17.925Z"
+    },
+    {
+      "id": "67e2",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: HACKSAW MACHINE",
+      "timestamp": "2025-07-24T01:50:00.580Z"
+    },
+    {
+      "id": "a922",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: HAND GRINDING 4\"",
+      "timestamp": "2025-07-24T01:50:50.692Z"
+    },
+    {
+      "id": "d45c",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: HAND GRINDING 7\"",
+      "timestamp": "2025-07-24T01:52:45.387Z"
+    },
+    {
+      "id": "cb91",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: BENCH GRINDING",
+      "timestamp": "2025-07-24T01:53:06.596Z"
+    },
+    {
+      "id": "c6fb",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: CUT OF SAW",
+      "timestamp": "2025-07-24T01:53:38.339Z"
+    },
+    {
+      "id": "7610",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: MESIN ROLL",
+      "timestamp": "2025-07-24T01:54:17.435Z"
+    },
+    {
+      "id": "6d29",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: POMPA CLEANING AC",
+      "timestamp": "2025-07-24T01:54:46.138Z"
+    },
+    {
+      "id": "3bf8",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: ELECTRICAL",
+      "timestamp": "2025-07-24T01:57:31.625Z"
     }
   ],
-  "unknown_coa": []
+  "unknown_coa": [
+    {
+      "id": "a6cd",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-WAREHOUSE: FUEL STORAGE TANK",
+      "timestamp": "2025-07-24T07:49:47.956Z",
+      "unknown_coa_list": [
+        "10.5411.0031\tBIAYA SERVICE",
+        "10.5411.0032\tBIAYA PEMAKAIAN SOLAR",
+        "10.5411.0033\tBIAYA PEMAKAIAN OLI & PELUMAS",
+        "10.5411.0041\tBIAYA PEMAKAIAN MATERIAL / SPAREPART/ ALAT KERJA",
+        "10.5511.0091\tBIAYA LAIN-LAIN"
+      ]
+    }
+  ]
 }

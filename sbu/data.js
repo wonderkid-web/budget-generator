@@ -1,4 +1,8 @@
 const Accounts = [
+ {
+    "code": "70.06.00.0000.01",
+    "name": "BIAYA PEMAKAIAN ALAT KANTOR"
+  },
   {
     "code": "01.1111.0004",
     "name": "KAS KECIL ESTATE"
@@ -29008,10 +29012,6 @@ const Accounts = [
     "name": "BIAYA JAMSOSTEK"
   },
   {
-    "code": "51.03.02.0000.01 (copy)",
-    "name": "BIAYA JAMSOSTEK"
-  },
-  {
     "code": "51.03.03.0000.01",
     "name": "BIAYA THR KARYAWAN"
   },
@@ -29551,10 +29551,7 @@ const Accounts = [
     "code": "70.05.00.0000.10",
     "name": "BIAYA STNK"
   },
-  {
-    "code": "70.06.00.0000.01",
-    "name": "BIAYA PEMAKAIAN ALAT KANTOR"
-  },
+ 
   {
     "code": "70.06.00.0000.02",
     "name": "BIAYA MATERAI"

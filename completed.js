@@ -48,6 +48,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             table.innerHTML = `
                 <thead>
                     <tr>
+                        <th>No.</th>
                         <th>Departemen</th>
                         <th>Selesai pada</th>
                         <th>Aksi</th>
@@ -58,9 +59,10 @@ document.addEventListener('DOMContentLoaded', async () => {
             `;
             const tbody = table.querySelector('tbody');
 
-            groupedBySBU[sbu].forEach(task => {
+            groupedBySBU[sbu].forEach((task, i) => {
                 const tr = document.createElement('tr');
                 tr.innerHTML = `
+                    <td>${i + 1}</td>
                     <td>${task.department}</td>
                     <td>${new Date(task.timestamp).toLocaleString()}</td>
                     <td><button class="delete-button" onclick="deleteCompletedTask('${task.id}')">Hapus</button></td>

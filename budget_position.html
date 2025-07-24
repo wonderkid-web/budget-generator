@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Konversi ke Format Excel</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    textarea {
+      width: 100%;
+      height: 150px;
+      margin-bottom: 10px;
+      font-family: monospace;
+    }
+    button {
+      padding: 10px 20px;
+      font-weight: bold;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h2>🔄 Konversi JSON ke Format Excel (3 Kolom)</h2>
+
+  <label for="input">Masukkan data JSON:</label>
+  <textarea id="input" placeholder='Contoh: [{"code":"51.03.03.0000.01","name":"BIAYA THR KARYAWAN"}]'></textarea>
+
+  <button onclick="convert()">Konversi</button>
+
+  <label for="output">Hasil (copy dan paste ke Excel):</label>
+  <textarea id="output" readonly></textarea>
+
+  <script>
+    function convert() {
+      const input = document.getElementById("input").value;
+      const output = document.getElementById("output");
+      try {
+        const header = `Nama\tPerusahaan\tAccounts/Code`
+        const data = JSON.parse(input);
+        const rows = data.map(item => `${item.name}\tPT Berlian Inti Mekar - Rengat\t${item.code}`);
+        output.value = [header, ...rows].join('\n');
+        output.select(); // otomatis select hasil agar tinggal Ctrl+C
+      } catch (e) {
+        output.value = "❌ Format JSON salah!";
+      }
+    }
+  </script>
+</body>
+</html>
