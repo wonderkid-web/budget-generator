@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tugas Selesai</title>
+    <link rel="stylesheet" href="../style/style.css" />
+    <style>
+      .sbu-section {
+        max-height: 400px;
+        overflow-y: auto;
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin-bottom: 20px;
+      }
+      .filter-box {
+        margin: 10px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="main-header">
+      <div class="header-content">
+        <span class="logo">✅</span>
+        <h1>Tugas Selesai</h1>
+        <span class="subtitle">Data Completed Tasks</span>
+      </div>
+    </header>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="../index.html">Home</a></li>
+        <!-- <li><a href="duplicates.html">Dept. Bermasalah</a></li> -->
+        <li><a href="completed.html">Tugas Selesai</a></li>
+        <!-- <li><a href="blank_nominals.html">COA Nominal Kosong</a></li> -->
+        <li><a href="unknown_coa.html">COA Tidak Dikenal</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <div class="column card">
+        <h2>Daftar Tugas Selesai</h2>
+
+        <!-- Filter Checkbox -->
+        <div class="filter-box">
+          <label>
+            <input type="checkbox" id="showImported" />
+            Tampilkan yang sudah di-import
+          </label>
+        </div>
+
+        <div id="completed-tasks-display">
+          <p>Loading data...</p>
+        </div>
+      </div>
+    </div>
+
+    <script src="../logic/completed.js"></script>
+  </body>
+</html>

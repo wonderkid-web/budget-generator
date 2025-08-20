@@ -1770,169 +1770,498 @@
       "id": "23ee",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.BANGUNAN/GEDUNG",
-      "timestamp": "2025-07-23T04:03:47.557Z"
+      "timestamp": "2025-07-23T04:03:47.557Z",
+      "import": true
     },
     {
       "id": "ce16",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.PERUMAHAN/MESS",
-      "timestamp": "2025-07-23T04:03:59.892Z"
+      "timestamp": "2025-07-23T04:03:59.892Z",
+      "import": true
     },
     {
       "id": "ebbb",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-PEMEL.BANGUNAN & INFRASTRUKTUR: PEMEL.INFRASTRUKTUR",
-      "timestamp": "2025-07-23T04:04:10.035Z"
+      "timestamp": "2025-07-23T04:04:10.035Z",
+      "import": true
     },
     {
       "id": "4364",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-ADMIN & UMUM: GENERAL",
-      "timestamp": "2025-07-23T06:41:10.739Z"
+      "timestamp": "2025-07-23T06:41:10.739Z",
+      "import": true
     },
     {
       "id": "2c65",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-FINANCE: GENERAL",
-      "timestamp": "2025-07-23T06:44:27.219Z"
+      "timestamp": "2025-07-23T06:44:27.219Z",
+      "import": true
     },
     {
       "id": "072f",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-PROCUREMENT: GENERAL",
-      "timestamp": "2025-07-23T06:45:29.819Z"
+      "timestamp": "2025-07-23T06:45:29.819Z",
+      "import": true
     },
     {
       "id": "9956",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-HCM: GENERAL",
-      "timestamp": "2025-07-23T06:46:05.915Z"
+      "timestamp": "2025-07-23T06:46:05.915Z",
+      "import": true
     },
     {
       "id": "80be",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MSA: GENERAL",
-      "timestamp": "2025-07-23T06:48:28.090Z"
+      "timestamp": "2025-07-23T06:48:28.090Z",
+      "import": true
     },
     {
       "id": "a484",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-SECURITY: GENERAL",
-      "timestamp": "2025-07-23T06:49:13.059Z"
+      "timestamp": "2025-07-23T06:49:13.059Z",
+      "import": true
     },
     {
       "id": "fa9b",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): GENERAL & HE: GENERAL/CIVIL",
-      "timestamp": "2025-07-23T06:50:19.666Z"
+      "timestamp": "2025-07-23T06:50:19.666Z",
+      "import": true
     },
     {
       "id": "7d8a",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): PLANTATION: GENERAL",
-      "timestamp": "2025-07-23T06:50:53.234Z"
+      "timestamp": "2025-07-23T06:50:53.234Z",
+      "import": true
     },
     {
       "id": "0fae",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-WAREHOUSE: GENERAL",
-      "timestamp": "2025-07-23T07:30:32.648Z"
+      "timestamp": "2025-07-23T07:30:32.648Z",
+      "import": true
     },
     {
       "id": "6484",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-LAB: GENERAL",
-      "timestamp": "2025-07-23T07:36:40.231Z"
+      "timestamp": "2025-07-23T07:36:40.231Z",
+      "import": true
     },
     {
       "id": "7071",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING SHED/DESPATCH: GENERAL",
-      "timestamp": "2025-07-24T01:41:00.339Z"
+      "timestamp": "2025-07-24T01:41:00.339Z",
+      "import": true
     },
     {
       "id": "eef8",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: GENERAL",
-      "timestamp": "2025-07-24T01:45:00.327Z"
+      "timestamp": "2025-07-24T01:45:00.327Z",
+      "import": true
     },
     {
       "id": "fbca",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL",
-      "timestamp": "2025-07-24T01:45:44.199Z"
+      "timestamp": "2025-07-24T01:45:44.199Z",
+      "import": true
     },
     {
       "id": "4bf9",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: LATHE MACHINE",
-      "timestamp": "2025-07-24T01:46:12.806Z"
+      "timestamp": "2025-07-24T01:46:12.806Z",
+      "import": true
     },
     {
       "id": "389b",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: SHAPING MACHINE",
-      "timestamp": "2025-07-24T01:46:56.054Z"
+      "timestamp": "2025-07-24T01:46:56.054Z",
+      "import": true
     },
     {
       "id": "6291",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: COMPRESSOR",
-      "timestamp": "2025-07-24T01:47:25.046Z"
+      "timestamp": "2025-07-24T01:47:25.046Z",
+      "import": true
     },
     {
       "id": "2622",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: BOR MILLING MACHINE",
-      "timestamp": "2025-07-24T01:49:17.925Z"
+      "timestamp": "2025-07-24T01:49:17.925Z",
+      "import": true
     },
     {
       "id": "67e2",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: HACKSAW MACHINE",
-      "timestamp": "2025-07-24T01:50:00.580Z"
+      "timestamp": "2025-07-24T01:50:00.580Z",
+      "import": true
     },
     {
       "id": "a922",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: HAND GRINDING 4\"",
-      "timestamp": "2025-07-24T01:50:50.692Z"
+      "timestamp": "2025-07-24T01:50:50.692Z",
+      "import": true
     },
     {
       "id": "d45c",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: HAND GRINDING 7\"",
-      "timestamp": "2025-07-24T01:52:45.387Z"
+      "timestamp": "2025-07-24T01:52:45.387Z",
+      "import": true
     },
     {
       "id": "cb91",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: BENCH GRINDING",
-      "timestamp": "2025-07-24T01:53:06.596Z"
+      "timestamp": "2025-07-24T01:53:06.596Z",
+      "import": true
     },
     {
       "id": "c6fb",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: CUT OF SAW",
-      "timestamp": "2025-07-24T01:53:38.339Z"
+      "timestamp": "2025-07-24T01:53:38.339Z",
+      "import": true
     },
     {
       "id": "7610",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: MESIN ROLL",
-      "timestamp": "2025-07-24T01:54:17.435Z"
+      "timestamp": "2025-07-24T01:54:17.435Z",
+      "import": true
     },
     {
       "id": "6d29",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: MEKANIKAL: POMPA CLEANING AC",
-      "timestamp": "2025-07-24T01:54:46.138Z"
+      "timestamp": "2025-07-24T01:54:46.138Z",
+      "import": true
     },
     {
       "id": "3bf8",
       "sbu": "PT Berlian Inti Mekar - Rengat",
       "department": "PT. BIM-RENGAT (MILL): DIVISI-MAINTENANCE: ELECTRICAL",
-      "timestamp": "2025-07-24T01:57:31.625Z"
+      "timestamp": "2025-07-24T01:57:31.625Z",
+      "import": true
+    },
+    {
+      "id": "79b8",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: General",
+      "timestamp": "2025-08-04T02:16:16.044Z",
+      "import": true
+    },
+    {
+      "id": "fe06",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: HYDRAULIC POWERPACK CAPSTAN NO.1",
+      "timestamp": "2025-08-04T02:23:18.443Z",
+      "import": true
+    },
+    {
+      "id": "c421",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: TRANSFER CARRIAGE NO.1 (NON AKTIF)",
+      "timestamp": "2025-08-04T02:25:20.516Z",
+      "import": true
+    },
+    {
+      "id": "5b96",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: HYDRAULIC POWERPACK LOADING HOPPER",
+      "timestamp": "2025-08-04T02:25:59.323Z",
+      "import": true
+    },
+    {
+      "id": "af63",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: PANEL MCC 1",
+      "timestamp": "2025-08-04T02:48:59.924Z",
+      "import": true
+    },
+    {
+      "id": "0c9d",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 1",
+      "timestamp": "2025-08-04T03:02:59.844Z",
+      "import": true
+    },
+    {
+      "id": "db64",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 4",
+      "timestamp": "2025-08-04T03:03:31.828Z",
+      "import": true
+    },
+    {
+      "id": "ec70",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 5",
+      "timestamp": "2025-08-04T03:04:22.213Z",
+      "import": true
+    },
+    {
+      "id": "717f",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 6",
+      "timestamp": "2025-08-04T03:04:47.485Z",
+      "import": true
+    },
+    {
+      "id": "6097",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 7",
+      "timestamp": "2025-08-04T03:05:30.980Z",
+      "import": true
+    },
+    {
+      "id": "d517",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 8",
+      "timestamp": "2025-08-04T03:05:58.812Z",
+      "import": true
+    },
+    {
+      "id": "160d",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 9",
+      "timestamp": "2025-08-04T03:06:29.812Z",
+      "import": true
+    },
+    {
+      "id": "9bf2",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 10",
+      "timestamp": "2025-08-04T03:06:58.508Z",
+      "import": true
+    },
+    {
+      "id": "8a11",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 11",
+      "timestamp": "2025-08-04T03:07:43.804Z",
+      "import": true
+    },
+    {
+      "id": "779d",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 12",
+      "timestamp": "2025-08-04T03:08:04.605Z",
+      "import": true
+    },
+    {
+      "id": "7398",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 13",
+      "timestamp": "2025-08-04T03:08:29.716Z",
+      "import": true
+    },
+    {
+      "id": "1fb5",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 14",
+      "timestamp": "2025-08-04T03:08:57.836Z",
+      "import": true
+    },
+    {
+      "id": "b8ef",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 15",
+      "timestamp": "2025-08-04T03:09:13.732Z",
+      "import": true
+    },
+    {
+      "id": "8552",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 16",
+      "timestamp": "2025-08-04T03:18:57.821Z",
+      "import": true
+    },
+    {
+      "id": "38b9",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 17",
+      "timestamp": "2025-08-04T03:19:43.532Z",
+      "import": true
+    },
+    {
+      "id": "d96e",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 18",
+      "timestamp": "2025-08-04T03:21:44.140Z",
+      "import": true
+    },
+    {
+      "id": "4553",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 19",
+      "timestamp": "2025-08-04T03:24:07.925Z",
+      "import": true
+    },
+    {
+      "id": "0f24",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 20",
+      "timestamp": "2025-08-04T03:24:56.900Z",
+      "import": true
+    },
+    {
+      "id": "886c",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 21",
+      "timestamp": "2025-08-04T03:25:16.404Z",
+      "import": true
+    },
+    {
+      "id": "0c15",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 22",
+      "timestamp": "2025-08-04T03:25:41.324Z",
+      "import": true
+    },
+    {
+      "id": "da96",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: LORY 23",
+      "timestamp": "2025-08-04T03:26:25.957Z",
+      "import": true
+    },
+    {
+      "id": "4691",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-LOADING RAMP: HYDRAULIC POWERPACK CAPSTAN NO.1",
+      "timestamp": "2025-08-19T07:34:19.767Z",
+      "import": true
+    },
+    {
+      "id": "48c9",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.002-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: HYDRAULIC POWERPACK CAPSTAN NO 2.xlsx",
+      "timestamp": "2025-08-20T03:14:04.955Z",
+      "import": false
+    },
+    {
+      "id": "1ce4",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.004-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: TROLLEY BRIDGE NO.1.xlsx",
+      "timestamp": "2025-08-20T03:14:56.659Z",
+      "import": false
+    },
+    {
+      "id": "4328",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.005-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: TROLLEY BRIDGE NO.2.xlsx",
+      "timestamp": "2025-08-20T03:15:18.907Z",
+      "import": false
+    },
+    {
+      "id": "2df6",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.008-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: TROLLEY BRIDGE INDEXER NO.3.xlsx",
+      "timestamp": "2025-08-20T03:15:38.507Z",
+      "import": false
+    },
+    {
+      "id": "85bb",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.009-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: TROLLEY BRIDGE INDEXER NO.4.xlsx",
+      "timestamp": "2025-08-20T03:23:06.187Z",
+      "import": false
+    },
+    {
+      "id": "0fa6",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.012-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: COMPRESSOR.xlsx",
+      "timestamp": "2025-08-20T03:23:22.187Z",
+      "import": false
+    },
+    {
+      "id": "5d02",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.013-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: CONDENSATE PIT C/W PUMP NO 1.xlsx",
+      "timestamp": "2025-08-20T03:23:41.340Z",
+      "import": false
+    },
+    {
+      "id": "da05",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.014-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: CONDENSATE PIT C/W PUMP NO 2.xlsx",
+      "timestamp": "2025-08-20T03:24:01.243Z",
+      "import": false
+    },
+    {
+      "id": "9f2f",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.015-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: PANEL STERILIZER.xlsx",
+      "timestamp": "2025-08-20T03:24:22.924Z",
+      "import": false
+    },
+    {
+      "id": "c0ed",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.023-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: STERILIZER NO.1.xlsx",
+      "timestamp": "2025-08-20T03:24:41.715Z",
+      "import": false
+    },
+    {
+      "id": "306d",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.024-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: STERILIZER NO.2.xlsx",
+      "timestamp": "2025-08-20T03:25:04.099Z",
+      "import": false
+    },
+    {
+      "id": "9b96",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.026-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: INDEXER RAIL TRACK NO 1.xlsx",
+      "timestamp": "2025-08-20T03:25:38.755Z",
+      "import": false
+    },
+    {
+      "id": "9788",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.027-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: INDEXER RAIL TRACK NO 2.xlsx",
+      "timestamp": "2025-08-20T03:26:44.571Z",
+      "import": false
+    },
+    {
+      "id": "660d",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.028-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: INDEXER RAIL TRACK NO 3.xlsx",
+      "timestamp": "2025-08-20T03:27:10.155Z",
+      "import": false
+    },
+    {
+      "id": "1c45",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.029-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: INDEXER RAIL TRACK NO 4.xlsx",
+      "timestamp": "2025-08-20T03:27:30.843Z",
+      "import": false
+    },
+    {
+      "id": "5e67",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "008-10.032.032-PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: TRANSFER CARRIAGE NO.1.xlsx",
+      "timestamp": "2025-08-20T03:29:01.171Z",
+      "import": false
     }
   ],
   "unknown_coa": [
@@ -1948,6 +2277,45 @@
         "10.5411.0041\tBIAYA PEMAKAIAN MATERIAL / SPAREPART/ ALAT KERJA",
         "10.5511.0091\tBIAYA LAIN-LAIN"
       ]
+    },
+    {
+      "id": "65bc",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: GENERAL",
+      "timestamp": "2025-08-20T01:13:17.522Z",
+      "unknown_coa_list": [
+        "81.06.00.0000.03\tBIAYA PENGOBATAN"
+      ]
+    },
+    {
+      "id": "a1d2",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: INDEXER RAIL TRACK NO 4",
+      "timestamp": "2025-08-20T03:51:14.171Z",
+      "unknown_coa_list": []
+    },
+    {
+      "id": "2cba",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: INDEXER RAIL TRACK NO 4",
+      "timestamp": "2025-08-20T03:51:51.011Z",
+      "unknown_coa_list": []
+    },
+    {
+      "id": "22ce",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: INDEXER RAIL TRACK NO 4",
+      "timestamp": "2025-08-20T03:52:05.843Z",
+      "unknown_coa_list": [
+        "`\tBIAYA PEMAKAIAN MATERIAL / SPAREPART"
+      ]
+    },
+    {
+      "id": "23fd",
+      "sbu": "PT Berlian Inti Mekar - Rengat",
+      "department": "PT. BIM-RENGAT (MILL): DIVISI-STERILIZER: INDEXER RAIL TRACK NO 4",
+      "timestamp": "2025-08-20T03:52:13.947Z",
+      "unknown_coa_list": []
     }
   ]
 }

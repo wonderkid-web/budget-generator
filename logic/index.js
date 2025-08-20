@@ -47,6 +47,13 @@ const sbuData = {
   },
 };
 
+function getSelectedCOA() {
+  const selectedSBU = getSelectedSBU();
+  const departmentName = document.getElementById("dept").value.trim();
+  const coa = selectedSBU.departments.find((d) => d.label === departmentName);
+  return coa;
+}
+
 function loadSBUData() {
   const deptSelect = document.getElementById("dept");
   deptSelect.innerHTML = ""; // Kosongkan pilihan departemen
@@ -127,13 +134,13 @@ function checkMismatch() {
     if (!code) {
       return false; // Skip if code is empty
     }
-    const lastDotIndex = code.lastIndexOf('.');
+    const lastDotIndex = code.lastIndexOf(".");
     if (lastDotIndex === -1) {
       return true; // Keep if no dot
     }
     const lastPart = code.substring(lastDotIndex + 1);
     if (!/^\d+$/.test(lastPart)) {
-        return true; // Keep if last part is not a number.
+      return true; // Keep if last part is not a number.
     }
     const numericValue = parseInt(lastPart, 10);
     return numericValue !== 0;
@@ -220,8 +227,13 @@ function displayDuplicateCoa() {
         const item = document.createElement("li");
         const info = duplicateCoaByDept[dept][code];
         // Tambahkan checkbox
-        const checked = ignoredDuplicateCoa[dept] && ignoredDuplicateCoa[dept].has(code);
-        item.innerHTML = `\n          <label>\n            <input type="checkbox" onchange="toggleIgnoreDuplicateCoa('${dept}','${code}', this.checked)" ${checked ? "checked" : ""}>\n            Abaikan\n          </label>\n          <b>${code} - ${info.name}</b> (ganda di baris: ${info.positions.join(", ")})\n        `;
+        const checked =
+          ignoredDuplicateCoa[dept] && ignoredDuplicateCoa[dept].has(code);
+        item.innerHTML = `\n          <label>\n            <input type="checkbox" onchange="toggleIgnoreDuplicateCoa('${dept}','${code}', this.checked)" ${
+          checked ? "checked" : ""
+        }>\n            Abaikan\n          </label>\n          <b>${code} - ${
+          info.name
+        }</b> (ganda di baris: ${info.positions.join(", ")})\n        `;
         list.appendChild(item);
       });
       container.appendChild(list);
@@ -343,6 +355,7 @@ function generatePivotTable() {
     .map((item) => item.line);
 
   const selectedSBU = getSelectedSBU();
+  console.log(`Selected SBU: ${selectedSBU.name}, Department: ${dept}`);
   const company = selectedSBU.name;
 
   const budgetName = `Budget ${company} 2025-${dept}`;
@@ -365,7 +378,7 @@ function generatePivotTable() {
 
     if (kode.endsWith(".00")) continue;
 
-        if (refMap.has(kode) && overrideWithInputName[i] !== true) {
+    if (refMap.has(kode) && overrideWithInputName[i] !== true) {
       akun = refMap.get(kode);
     }
 
@@ -418,7 +431,11 @@ function generatePivotTable() {
     "DESEMBER",
   ];
 
-  let tableResult = `\n    <table class="o_account_reports_table">\n      <thead>\n        <tr style="background-color: yellow; font-weight: bold;">\n          <th>ACC. NO</th>\n          <th>ACC. NAME</th>\n          ${monthFullHeaders.map((h) => `<th>${h}</th>`).join("")}\n          <th>TOTAL</th>\n        </tr>\n      </thead>\n      <tbody>\n  `;
+  let tableResult = `\n    <table class="o_account_reports_table">\n      <thead>\n        <tr style="background-color: yellow; font-weight: bold;">\n          <th>ACC. NO</th>\n          <th>ACC. NAME</th>\n          ${monthFullHeaders
+    .map((h) => `<th>${h}</th>`)
+    .join(
+      ""
+    )}\n          <th>TOTAL</th>\n        </tr>\n      </thead>\n      <tbody>\n  `;
 
   const monthlyTotals = Array(12).fill(0);
   let grandTotal = 0;
@@ -432,20 +449,26 @@ function generatePivotTable() {
 
   for (const kode of sortedKodes) {
     const data = pivotData[kode];
-    tableResult += `\n        <tr>\n          <td>${kode}</td>\n          <td>${data.name}</td>\n          ${data.values
-            .map((val, i) => {
-              monthlyTotals[i] += val;
-              return `<td class="number">${formatNumber(val)}</td>`;
-            })
-            .join("")}\n          <td class="number" style="font-weight: bold;">${formatNumber(
-            data.total
-          )}</td>\n        </tr>\n      `;
+    tableResult += `\n        <tr>\n          <td>${kode}</td>\n          <td>${
+      data.name
+    }</td>\n          ${data.values
+      .map((val, i) => {
+        monthlyTotals[i] += val;
+        return `<td class="number">${formatNumber(val)}</td>`;
+      })
+      .join(
+        ""
+      )}\n          <td class="number" style="font-weight: bold;">${formatNumber(
+      data.total
+    )}</td>\n        </tr>\n      `;
     grandTotal += data.total;
   }
 
   tableResult += `\n    <tr style="background-color: yellow; font-weight: bold;">\n      <td colspan="2">TOTAL</td>\n      ${monthlyTotals
-        .map((total) => `<td class="number">${formatNumber(total)}</td>`)
-        .join("")}\n      <td class="number">${formatNumber(grandTotal)}</td>\n    </tr>\n  `;
+    .map((total) => `<td class="number">${formatNumber(total)}</td>`)
+    .join("")}\n      <td class="number">${formatNumber(
+    grandTotal
+  )}</td>\n    </tr>\n  `;
 
   tableResult += `</tbody></table>`;
   document.getElementById("output").textContent = result.trim();
@@ -486,7 +509,7 @@ function generateMonthlyReport() {
 
     if (kode.endsWith(".00")) continue;
 
-        if (refMap.has(kode) && overrideWithInputName[i] !== true) {
+    if (refMap.has(kode) && overrideWithInputName[i] !== true) {
       akun = refMap.get(kode);
     }
 
@@ -566,12 +589,28 @@ function generateMonthlyReport() {
             .replace(".", ",")
         : "0,00";
 
-    tableResult += `\n        <tr class="o_account_reports_header" style="font-weight: bold; background-color: #f2f2f2;">\n          <td colspan="3">${monthName} (${records.length})</td>\n          <td class="number">${formatNumber(monthTotalAnggaran)}</td>\n          <td class="number">${formatNumber(monthTotalSaldo)}</td>\n          <td class="number">${monthTotalAchievement}</td>\n        </tr>\n      `;
+    tableResult += `\n        <tr class="o_account_reports_header" style="font-weight: bold; background-color: #f2f2f2;">\n          <td colspan="3">${monthName} (${
+      records.length
+    })</td>\n          <td class="number">${formatNumber(
+      monthTotalAnggaran
+    )}</td>\n          <td class="number">${formatNumber(
+      monthTotalSaldo
+    )}</td>\n          <td class="number">${monthTotalAchievement}</td>\n        </tr>\n      `;
 
     records.sort((a, b) => a.accountCode.localeCompare(b.accountCode));
 
     for (const record of records) {
-      tableResult += `\n            <tr>\n              <td>${record.division}</td>\n              <td>${record.accountCode}</td>\n              <td>${record.accountName}</td>\n              <td class="number">${formatNumber(record.anggaran)}</td>\n              <td class="number">${formatNumber(record.saldo)}</td>\n              <td class="number">${record.achievement}</td>\n            </tr>\n          `;
+      tableResult += `\n            <tr>\n              <td>${
+        record.division
+      }</td>\n              <td>${record.accountCode}</td>\n              <td>${
+        record.accountName
+      }</td>\n              <td class="number">${formatNumber(
+        record.anggaran
+      )}</td>\n              <td class="number">${formatNumber(
+        record.saldo
+      )}</td>\n              <td class="number">${
+        record.achievement
+      }</td>\n            </tr>\n          `;
     }
   }
 
@@ -592,6 +631,13 @@ function copyOutput() {
     .catch((err) => alert("❌ Gagal menyalin: " + err));
 }
 
+function getFilename() {
+  const dept = document.getElementById("dept").value.trim();
+  const coa = getSelectedCOA();
+  const budgetName = `${dept}`;
+  return `${coa.code}-${budgetName}.xlsx`;
+}
+
 function exportToExcel() {
   const outputText = document.getElementById("output").textContent.trim();
   if (!outputText) {
@@ -607,12 +653,7 @@ function exportToExcel() {
 
   XLSX.utils.book_append_sheet(wb, ws, "Budget Data");
 
-  const selectedSBU = getSelectedSBU();
-  const company = selectedSBU.name;
-  const dept = document.getElementById("dept").value.trim();
-  const budgetName = `Budget ${company} 2025-${dept}`;
-  const filename = `${budgetName}.xlsx`;
-
+  const filename = getFilename();
   XLSX.writeFile(wb, filename);
 
   alert("✅ Data berhasil diekspor ke " + filename + "!");
@@ -650,7 +691,7 @@ function generateBudgetLines() {
 
     if (kode.endsWith(".00")) continue;
 
-        if (refMap.has(kode) && overrideWithInputName[i] !== true) {
+    if (refMap.has(kode) && overrideWithInputName[i] !== true) {
       akun = refMap.get(kode);
     }
 
@@ -693,10 +734,13 @@ async function markCurrentTaskAsCompleted() {
     return;
   }
 
+  const filename = getFilename();
+
   const dataToPost = {
     sbu: companyName,
-    department: departmentName,
+    department: filename,
     timestamp: new Date().toISOString(),
+    import: false,
   };
 
   try {
@@ -709,6 +753,7 @@ async function markCurrentTaskAsCompleted() {
     });
 
     if (response.ok) {
+      exportToExcel();
       alert(
         `✅ Tugas untuk SBU: ${companyName}, Departemen: ${departmentName} berhasil ditandai sebagai selesai!`
       );
@@ -725,11 +770,13 @@ async function markCurrentTaskAsCompleted() {
 
 // Initial population
 async function saveUnknownCoaToServer() {
-  const unknownCoaText = document.getElementById("fullMismatch").textContent.trim();
-  if (!unknownCoaText) {
-    alert("Tidak ada data COA tidak dikenal untuk disimpan.");
-    return;
-  }
+  const unknownCoaText = document
+    .getElementById("fullMismatch")
+    .textContent.trim();
+  // if (!unknownCoaText) {
+  //   alert("Tidak ada data COA tidak dikenal untuk disimpan.");
+  //   return;
+  // }
 
   const selectedSBU = getSelectedSBU();
   const companyName = selectedSBU.name;
@@ -739,7 +786,9 @@ async function saveUnknownCoaToServer() {
     sbu: companyName,
     department: departmentName,
     timestamp: new Date().toISOString(),
-    unknown_coa_list: unknownCoaText.split('\n').filter(line => line.trim() !== '')
+    unknown_coa_list: unknownCoaText
+      .split("\n")
+      .filter((line) => line.trim() !== ""),
   };
 
   try {
