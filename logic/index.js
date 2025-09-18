@@ -3,6 +3,8 @@ let overrideWithInputName = {};
 let duplicateCoaByDept = {};
 let ignoredDuplicateCoa = {}; // key: dept, value: Set of COA code
 
+const DATABASE = 'https://budget-generator.tiiny.site/db.json'
+
 const sbuData = {
   bimp: {
     name: "PT Berlian Inti Mekar - Palembang",
